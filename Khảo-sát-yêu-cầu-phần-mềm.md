@@ -30,14 +30,16 @@
      ![image](https://user-images.githubusercontent.com/83121577/236672240-097e3a49-e788-4ba4-9082-6990aa9a442f.png)
   *  Nhanh nhẹn: Jungle Speed
 
-
+     ![image](https://user-images.githubusercontent.com/83121577/236693696-66753f6d-9900-49c3-895a-43be2d601dac.png)
   *  Nhập vai: Arkadia quest
 
-
+     ![image](https://user-images.githubusercontent.com/83121577/236693715-e1d630c6-e2e3-4bd9-95e2-0827f97c566a.png)
   *  Kinh tế: Cờ tỷ phú
 
-
+     ![image](https://user-images.githubusercontent.com/83121577/236693666-e63aab69-21ff-4d01-a37f-153feb001aef.png)
   *  Đặt thẻ: Conan hồi kết
+
+     ![image](https://user-images.githubusercontent.com/83121577/236693645-5929b735-11df-4199-a534-eb14cd8a3b0c.png)
   *  …
 
 * Số lượng người chơi: Người dùng có thể xem được số lượng người tối đa và tối thiểu đối với mỗi bộ boardgame.
