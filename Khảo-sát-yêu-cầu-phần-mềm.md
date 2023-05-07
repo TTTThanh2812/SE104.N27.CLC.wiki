@@ -4,7 +4,7 @@
 
 ## Yêu cầu phần mềm: 
 ### Web khách hàng:
-Với tư cách người thuê tôi muốn biết có đối với boardgame:
+#### Với tư cách người thuê tôi muốn biết một số thông tin đối với boardgame:
 * Đề cử game hot (boardgame được thuê): Người dùng có thể coi được các boardgame đang hot hiện nay.
 * Xem được các loại boardgame hiện có (vẫn còn) để cho thuê: Với mỗi loại boardgame người dùng có thể coi số lượng, phiên bản của những loại vẫn còn để cho thuê.
 * Các boardgame được chia vào nhiều thể loại khác nhau:
@@ -62,35 +62,36 @@ Với tư cách người thuê tôi muốn biết có đối với boardgame:
   *  Cho phép người dùng được lựa chọn tình trạng của bộ boardgame (mới/ cũ)
   *  Cho người dùng biết giá tiền thuê boardgame dựa trên số ngày, phiên bản và tình trạng mà người dùng đã chọn (Ghi rõ số tiền thuê và tiền cọc)
   *  Thông báo đã đặt chỗ thành công/thất bại:
-     *  Thất bại: người dùng đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)
-+	
-	Thông tin khách hàng
-+	Đăng nhập: đăng nhập thông tin khách hàng
-+	Đăng ký: cho phép người dùng đăng ký khách hàng mới
-+	Quản lý:
-•	Cho phép khách hàng xem được mã số khách hàng
-•	Xem được các đơn hàng đã thuê
-•	Xem được thời gian giữ tối đa (thời gian còn lại) của đơn hàng đã đăng ký giữ chỗ để thuê
-•	Xem được số điểm tích lũy
-•	Xem được thời gian còn lại của bộ boardgame hiện đang thuê.
-+	Có thể đăng ký tháng (? k/tháng thuê không giới hạn số lượng với mỗi lần thuê chỉ được thuê 1 bộ và sau 3 tháng tiền cọc mỗi lần thuê được giảm 50%)
-	Quy định:
-+	Mỗi lần thuê chỉ thuê duy nhất được 1 boardgame. 
-+	Thời gian giữ chỗ tối đa là 12 tiếng tính từ khi đặt chỗ thành công.
-+	Tiền thuê game sẽ bằng tổng tiền thuê và tiền cọc của các bộ game được chọn.
-+	Số ngày có thể thuê tối đa là 60 ngày.
-+	Phải trả lại boardgame theo đúng thời hạn (nếu trễ nộp thêm ?k /ngày).
-+	Phải trả lại nguyên vẹn như khi được giao (nếu hư, mất nộp thêm ?k/chi tiết).
-	Cửa hàng: (Xét trường hợp chỉ có một của hàng duy nhất)
-+	Địa chỉ cửa hàng.
-+	Giờ mở cửa – đóng cửa.
-	
+     *  Thất bại: người dùng đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)	
 
-Web admin
-	Có bao nhiêu khách hàng đăng ký thuê boardgame trong ngày
-+	Với mỗi mã của boardgame đi kèm với mã khách hàng đăng ký thuê tương ứng.
-+	Thời gian tới hạn của mỗi bộ boardgame được đăng ký thuê.
-+	Giá thuê của mỗi bộ boardgame đã được đăng ký (khách hàng đã chọn luôn số ngày cần thuê).
+#### Với tư cách người thuê tôi muốn biết thông tin cá nhân của chính mình
+* Đăng nhập: đăng nhập thông tin khách hàng
+* Đăng ký: cho phép người dùng đăng ký khách hàng mới
+* Quản lý:
+  *  Cho phép khách hàng xem được mã số khách hàng
+  *  Xem được các đơn hàng đã thuê
+  *  Xem được thời gian giữ tối đa (thời gian còn lại) của đơn hàng đã đăng ký giữ chỗ để thuê
+  *  Xem được số điểm tích lũy
+  *  Xem được thời gian còn lại của bộ boardgame hiện đang thuê.
+  *  Có thể đăng ký tháng (? k/tháng thuê không giới hạn số lượng với mỗi lần thuê chỉ được thuê 1 bộ và sau 3 tháng tiền cọc mỗi lần thuê được giảm 50%)
+
+#### Với tư cách người thuê tôi muốn biết một sô quy định mà tôi phải tuân thủ:
+* Mỗi lần thuê chỉ thuê duy nhất được 1 boardgame. 
+* Thời gian giữ chỗ tối đa là 12 tiếng tính từ khi đặt chỗ thành công.
+* Tiền thuê game sẽ bằng tổng tiền thuê và tiền cọc của các bộ game được chọn.
+* Số ngày có thể thuê tối đa là 60 ngày.
+* Phải trả lại boardgame theo đúng thời hạn (nếu trễ nộp thêm ?k /ngày).
+* Phải trả lại nguyên vẹn như khi được giao (nếu hư, mất nộp thêm ?k/chi tiết).
+
+#### Với tư cách người thuê tôi muốn biết địa chỉ và giờ hoạt động của cửa hàng: (Xét trường hợp chỉ có một của hàng duy nhất)
+* Địa chỉ cửa hàng.
+* Giờ mở cửa – đóng cửa.
+
+### Web admin
+* Có bao nhiêu khách hàng đăng ký thuê boardgame trong ngày
+* Với mỗi mã của boardgame đi kèm với mã khách hàng đăng ký thuê tương ứng.
+* Thời gian tới hạn của mỗi bộ boardgame được đăng ký thuê.
+* Giá thuê của mỗi bộ boardgame đã được đăng ký (khách hàng đã chọn luôn số ngày cần thuê).
 	Xem được mã số khách hàng – mã boardgame đang được thuê, thời gian tới hạn của boardgame đó.
 	Cập nhập lại trình trạng của boardgame sau khi được trả lại (tiền đền bù nếu có).
 	Khách hàng:
