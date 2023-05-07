@@ -88,26 +88,25 @@
 * Giờ mở cửa – đóng cửa.
 
 ### Web admin
+#### Với tư cách người quản lý tôi muốn biết một số thông tin đối với boardgame:
 * Có bao nhiêu khách hàng đăng ký thuê boardgame trong ngày
-* Với mỗi mã của boardgame đi kèm với mã khách hàng đăng ký thuê tương ứng.
-* Thời gian tới hạn của mỗi bộ boardgame được đăng ký thuê.
-* Giá thuê của mỗi bộ boardgame đã được đăng ký (khách hàng đã chọn luôn số ngày cần thuê).
-	Xem được mã số khách hàng – mã boardgame đang được thuê, thời gian tới hạn của boardgame đó.
-	Cập nhập lại trình trạng của boardgame sau khi được trả lại (tiền đền bù nếu có).
-	Khách hàng:
-+	Xem được số điểm tích lũy của khách hàng.
-+	Lịch sử thuê boardgame.
-+	Boardgame đang thuê (ngày tới hạn).
-+	Boardgame đăng ký thuê (phiên bản đăng ký [mã], số ngày cần thuê, giá thuê).
-	Boardgame:
-+	Mỗi bộ boardgame sẽ có một mã số tương ứng với nó – giá thuê, cọc của chúng (số ngày, phiên bản, tình trạng).(?% /giá tiền của bộ boardgame tương ứng và tùy vào tình trạng của nó).
-+	Số lượng còn lại của mỗi bộ boardgame.
-+	Với mỗi bộ boardgame xem được số lượng còn lại của mỗi phiên bản.
-+	Cập nhập số lượng của mỗi boardgame hiện đang có (thêm/bớt)
-+	Thống kê số lượng boardgame được thuê trong 1 tháng
-+	Thống kê số lượng thuê mỗi phiên bản đối với từng boardgame.
-+	Thống kê lời lỗ đối với mỗi boardgame (tiền mua boardgame – tổng tiền thuê của boardgame đó)
-+	Xóa các boardgame không còn cho thuê:
-+	Thêm các boardgame mới được nhập về:
-	
+* Mỗi bộ boardgame sẽ có một mã số tương ứng với nó – giá thuê, cọc của chúng dựa trên
+(số ngày, phiên bản, tình trạng) và (?% /giá tiền của bộ boardgame tương ứng và tùy vào tình trạng của nó).
+* Số lượng còn lại của mỗi bộ boardgame.
+* Với mỗi bộ boardgame xem được số lượng còn lại của mỗi phiên bản.
+* Cập nhập số lượng của mỗi boardgame hiện đang có (thêm/bớt)
+* Cập nhập lại trình trạng của boardgame sau khi được trả lại
+* Thống kê số lượng boardgame được thuê trong 1 tháng
+* Thống kê số lượng thuê mỗi phiên bản đối với từng boardgame.
+* Thống kê lời lỗ đối với mỗi boardgame (tiền mua boardgame – tổng tiền thuê của boardgame đó)
+* Xóa các boardgame không còn cho thuê:
+* Thêm các boardgame mới được nhập về:
+#### Với tư cách người quản lý tôi muốn biết một số thông tin của khách hàng:
+* Với mỗi khách hàng 
+  * Xem được một số thông tin cá nhân của khách hàng (Họ tên, mã số khách hàng, số điện thoại, điểm tích lũy)
+  * Xem được lịch sử thuê boardgame với mã của boardgame tương ứng đi kèm.
+  * Xem được mã số khách hàng – mã boardgame đang được thuê, thời gian tới hạn của boardgame đó.
+  * Boardgame đăng ký thuê (phiên bản đăng ký [mã], số ngày cần thuê, giá thuê, thời gian đặt chỗ tối đa).
+  * Giá thuê của mỗi bộ boardgame đã được đăng ký (khách hàng đã chọn luôn số ngày cần thuê).
+
 
