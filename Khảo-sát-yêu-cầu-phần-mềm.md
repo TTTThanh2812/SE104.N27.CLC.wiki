@@ -5,7 +5,7 @@
 ## Yêu cầu phần mềm: 
 ### Web khách hàng:
 #### Với tư cách người thuê tôi muốn biết một số thông tin đối với boardgame:
-* Đề cử game hot (boardgame được thuê): Người dùng có thể coi được các boardgame đang hot hiện nay.
+* Đề cử game hot (boardgame được thuê): Người dùng có thể coi được danh sách các boardgame đang hot hiện nay.
 * Xem được các loại boardgame hiện có (vẫn còn) để cho thuê: Với mỗi loại boardgame người dùng có thể coi số lượng, phiên bản của những loại vẫn còn để cho thuê.
 * Các boardgame được chia vào nhiều thể loại khác nhau:
   * Chiến thuật trừu tượng: Cờ vua, Cờ tướng, Cờ vây, …
