@@ -1,6 +1,7 @@
  - Đăng xuất 
  - Đăng ký
-*** WEB KHÁCH HÀNG**
+
+* WEB KHÁCH HÀNG
  - Trang chủ
  - Thể loại
  - Thông tin từng thể loại
@@ -8,7 +9,8 @@
  - Xác nhận quy tắc
  - Thông tin người dùng
  - Bảng xếp hạng
-*** WEB ADMIN**
+
+*WEB ADMIN
  - Khách hàng
  - Thông tin khách hàng
  - Board game
