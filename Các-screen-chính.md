@@ -1,7 +1,7 @@
  - Đăng xuất 
  - Đăng ký
 
-* WEB KHÁCH HÀNG
+*WEB KHÁCH HÀNG
  - Trang chủ
  - Thể loại
  - Thông tin từng thể loại
