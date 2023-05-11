@@ -1,5 +1,12 @@
 # Board game đăng ký giữ chỗ thuê:
 * Là một danh sách các board game được khách hàng đăng ký giữ chỗ để thuê. 
+  
+  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Giờ tới hạn |
+  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|-------------|
+  | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 10:30 AM| 
+  | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 12:45 PM| 
+  | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 4:15 PM| 
+
   * Với khách hàng có một **MSHK** và **SĐT**
     * **MSKH**: là 1 dãy 8 số ngẫu nhiên
   * Với boardgame hiển thị ra **Tên boardgame**, **Phiên bản**, **MSBG** (giả sử mỗi boardgame chỉ thuộc 1 thể loại duy nhất)
@@ -26,6 +33,13 @@
 
 # Board game đã cho thuê:
 * Là danh sách các board game được cho thuê theo ngày
+
+  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày tới hạn |
+  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|
+  | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
+  | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
+  | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
+
   * Với khách hàng có một **MSHK** và **SĐT**
   * Với boardgame hiển thị ra **Tên boardgame**, **Phiên bản**, **MSBG** (giả sử mỗi boardgame chỉ thuộc 1 thể loại duy nhất)
   * Số ngày cần thuê boardgame 
@@ -37,6 +51,13 @@
 
 # Board game tới hạn trả:
 * Là danh sách các board game cần được trả theo ngày
+
+  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày cho thuê |
+  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|
+  | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
+  | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
+  | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
+
   * Với khách hàng có một **MSHK** và **SĐT**
   * Với boardgame hiển thị ra **Tên boardgame**, **Phiên bản**, **MSBG** (giả sử mỗi boardgame chỉ thuộc 1 thể loại duy nhất)
   * Số ngày cần thuê boardgame 
@@ -48,3 +69,34 @@
 
 
 # Tất cả Board game:
+* Là danh sách số lượng các thể loại đã cho thuê/ còn lại
+
+  | STT | Thể loại | Đã cho thuê| Còn lại|
+  |-----|----------|------------|--------|
+  | 1 | Xúc sắc | 12 | 9 | 
+  | 2| Ẩn vai trò | 2 | 10 | 
+  | 3| Thẻ bài | 10 | 6 | 
+
+* Sau khi click vào từng thể loại -> ta có danh sách số lượng các boardgame theo thể loại đã cho thuê/ còn lại
+
+  | STT | Thể loại | Board game| Đã cho thuê| Còn lại |
+  |-----|----------|-----------|------------|---------|
+  | 1 | Thẻ bài | Uno | 7 | 2 |
+  | 2| Thẻ bài | Mèo nổ | 2 | 1 |
+  | 3| Thẻ bài | Bài tây | 1 | 3 | 
+
+* Sau khi click vào từng Board game -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
+
+  | STT | Thể loại | Board game| Phiên bản | Đã cho thuê| Còn lại |
+  |-----|----------|-----------|-----------|------------|---------|
+  | 1 | Thẻ bài | Uno | Mattel | 3 | 0 |
+  | 2| Thẻ bài | Uno | Battle | 2 | 1 |
+  | 3| Thẻ bài | Uno | Storm | 2 | 1 | 
+
+* Sau khi click vào từng Phiên bản -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
+
+  | STT | Thể loại | Board game| Phiên bản | MSBG | Tình trạng | Ghi chú |
+  |-----|----------|-----------|-----------|------|------------|---------|
+  | 1 | Thẻ bài | Uno | Mattel | 12546723 | Đang cho thuê | Không |
+  | 2 | Thẻ bài | Uno | Mattel | 12546734 | Đang trong kho | Không |
+  | 3 | Thẻ bài | Uno | Mattel | 12546712 | Đang trong kho | Thiếu bài | 
