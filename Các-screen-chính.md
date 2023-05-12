@@ -4,7 +4,7 @@
 *WEB KHÁCH HÀNG
  - Trang chủ
  - Thể loại
- - Thông tin từng thể loại
+ - Thông tin từng board game
  - Nhập các thông tin để thuê
  - Xác nhận quy tắc
  - Thông tin người dùng
