@@ -9,6 +9,7 @@
  - Xác nhận quy tắc
  - Thông tin người dùng
  - Bảng xếp hạng
+ - Đổi mật khẩu
 
 *WEB ADMIN
  - Khách hàng
