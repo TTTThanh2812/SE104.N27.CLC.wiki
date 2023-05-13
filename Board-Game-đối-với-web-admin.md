@@ -108,16 +108,16 @@ Là danh sách các board game đang được cho thuê
     * Khi click vào xóa boardgame -> Trang cho chọn những boardgame cần được xóa, có thể tìm kiếm và lọc để tìm kiếm dễ dàng hơn
 
 *  Sau khi click vào từng boardgame 
-  * Mô tả boardgame: Cung cấp mô tả ngắn về boardgame để admin và khách hàng có thể hiểu về nó.
-  * Thông tin boardgame: Nếu tình trạng là đang cho thuê, có thêm MSKH, tên khách hàng 
-  ```sh
-  MSBG:
-  Tên:
-  Thể loại:
-  Phiên bản:
-  Tình trạng:
-    MSKH:
-    Tên khách hàng:
-  Ghi chú: 
-  ```
-  * Xóa boardgame đang xem: Cho phép admin xóa boardgame đang được xem trên trang hiện tại
+   * Mô tả boardgame: Cung cấp mô tả ngắn về boardgame để admin và khách hàng có thể hiểu về nó.
+   * Thông tin boardgame: Nếu tình trạng là đang cho thuê, có thêm MSKH, tên khách hàng 
+   ```sh
+   MSBG:
+   Tên:
+   Thể loại:
+   Phiên bản:
+   Tình trạng:
+     MSKH:
+     Tên khách hàng:
+   Ghi chú: 
+   ```
+   * Xóa boardgame đang xem: Cho phép admin xóa boardgame đang được xem trên trang hiện tại
