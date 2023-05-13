@@ -21,6 +21,7 @@ b./ Content
 | 1 | Mũi tên | Button |  | Hiển thị thông tin của Boardgame |
 
 c./ Footer
+
 +) Giao diện:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/21c5a9d6-b0d0-4360-a966-0c32944b8966)
 +) Mô tả: 
