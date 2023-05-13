@@ -2,11 +2,11 @@
 
 # Header
 Các button chuyển trang
-   Trang chủ: chuyển đến Trang chủ của web
-   Thể loại: chuyển đến trang thể loại
-   Tài khoản: chuyển đến trang Tài khoản người dùng
-   Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
-   Đăng nhập
+   - Trang chủ: chuyển đến Trang chủ của web
+   - Thể loại: chuyển đến trang thể loại
+   - Tài khoản: chuyển đến trang Tài khoản người dùng
+   - Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
+   - Đăng nhập
 
 # Tìm kiếm board game
  Tìm kiếm board game theo tên
