@@ -22,6 +22,27 @@
     Email: 123@gmail.com
     Điểm tích lũy: 123
     ```
+  * Boardgame đang đặt chỗ:
+
+    ```sh
+    Tên boardgame: 
+    Phiên bản: 
+    Số ngày thuê:
+    ```
+  * Boardgame đăng thuê:
+
+    ```sh
+    MSBG:
+    Tên boardgame: 
+    Phiên bản: 
+    Số ngày thuê:
+    Tiền thuê:
+    Tiền cọc:
+    Ngày bắt đầu thuê:
+    Ngày hết hạn thuê:
+    Số ngày thuê còn lại:
+    ```
+
   * Lịch sử thuê khách hàng: Hiển thị lịch sử đã thuê của khách hàng, bao gồm thông tin về thuê boardgame, tiền thuê, tiền cọc, tiền phạt số ngày, ngày thuê, ngày trả. Điều này giúp admin theo dõi và xem lại lịch sử thuê của khách hàng.
 
     | STT | MSBG | Board game | Phiên bản | Tiền thuê | Tiền cọc | Tiền phạt | Số ngày thuê | Ngày thuê | Ngày trả |
