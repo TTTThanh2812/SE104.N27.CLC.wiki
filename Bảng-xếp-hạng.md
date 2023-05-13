@@ -14,7 +14,9 @@ a./Header
 b./ Content
 
 +) Giao diện:
+
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/4abd91b1-6556-46bb-b25e-3e3ec9ded1e6)
+
 +) Mô tả
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
