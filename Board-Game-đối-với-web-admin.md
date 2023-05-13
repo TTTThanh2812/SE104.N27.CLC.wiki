@@ -13,11 +13,11 @@ Là một danh sách các board game được khách hàng đã đặt chỗ đ�
 * Công cụ tìm kiếm và lọc: Cung cấp các công cụ để tìm kiếm và lọc đặt chỗ dễ dàng, ví dụ: theo ngày, trạng thái, tên khách hàng, v.v.
 * Các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận, hủy, gửi thông báo, v.v.
 
-  | STT | MSĐC | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày | Giờ | Ghi chú | Trạng thái |
-  |-----|------|------|-----|-------|-----------|-----------|------|--------------|----------|---------|------|-----|---------|------------|
-  | 1 | |12345678 | 0123456789 | 123@gmail.com | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 00/00/0000 |10:30 AM| | Hủy bỏ |
-  | 2| |12345679 | 0123456798 | 124@gmail.com | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 00/00/0000 | 12:45 PM| |Đang đặt chỗ |
-  | 3| |12345698 | 0123546789 | 178@gmail.com | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 00/00/0000|4:15 PM| | Đã thuê thành công|
+  | STT | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày | Giờ | Ghi chú | Trạng thái |
+  |-----|------|-----|-------|-----------|-----------|------|--------------|----------|---------|------|-----|---------|------------|
+  | 1 |12345678 | 0123456789 | 123@gmail.com | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 00/00/0000 |10:30 AM| | Hủy bỏ |
+  | 2|12345679 | 0123456798 | 124@gmail.com | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 00/00/0000 | 12:45 PM| |Đang đặt chỗ |
+  | 3|12345698 | 0123546789 | 178@gmail.com | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 00/00/0000|4:15 PM| | Đã thuê thành công|
 
   * Với khách hàng có một **MSHK** và **SĐT**
     * **MSKH**: là 1 dãy 8 số ngẫu nhiên
@@ -45,7 +45,7 @@ Là danh sách các board game đang được cho thuê
  * Ngày kết thúc thuê: Hiển thị ngày kết thúc cho thuê boardgame.
  * Giá thuê
  * Giá cọc: để biết được số tiền cần trả lại cho khách hàng khi họ tới trả boardgame 
- * Trạng thái: Cho biết trạng thái hiện tại của boardgame đang được cho thuê (Còn hạn, hết hạn)
+ * Trạng thái: Cho biết trạng thái hiện tại của boardgame đang được cho thuê (Còn hạn, hết hạn, đã trả)
   
   | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc | Trạng thái |
   |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|---------------|------------|
@@ -59,15 +59,25 @@ Là danh sách các board game đang được cho thuê
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/895f4b6a-f181-429e-8123-f7135c332149)
 
 # 3. Tất cả Board game:
-* Là danh sách số lượng các thể loại đã cho thuê/ còn lại
+**Giả sử mỗi boardgame chỉ thuộc duy nhất một thể loại**
+* Với trang board game chung
+ *Hiển thị danh sách số lượng các thể loại đã cho thuê/ còn lại
 
   | STT | Thể loại | Đã cho thuê| Còn lại|
   |-----|----------|------------|--------|
   | 1 | Xúc sắc | 12 | 9 | 
   | 2| Ẩn vai trò | 2 | 10 | 
   | 3| Thẻ bài | 10 | 6 | 
-
-* Sau khi click vào từng thể loại -> ta có danh sách số lượng các boardgame theo thể loại đã cho thuê/ còn lại
+ * Có tùy chọn thêm boardgame mới 
+   * Sau khi click vào tùy chọn thêm boardgame mới -> Trang cho phép nhập thông tin boardgame mới cần thuê
+      ```sh
+      Tên board game:
+      Thể loại:
+      Phiên bản:
+      ```
+* Sau khi click vào từng thể loại 
+  * Thông tin thể loại boardgame 
+  * danh sách số lượng các boardgame theo thể loại đã cho thuê/ còn lại
 
   | STT | Thể loại | Board game| Đã cho thuê| Còn lại |
   |-----|----------|-----------|------------|---------|
@@ -75,7 +85,9 @@ Là danh sách các board game đang được cho thuê
   | 2| Thẻ bài | Mèo nổ | 2 | 1 |
   | 3| Thẻ bài | Bài tây | 1 | 3 | 
 
-* Sau khi click vào từng Board game -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
+* Sau khi click vào từng Board game 
+  * Thông tin boardgame: Hiển thị các thông tin về boardgame như tên, liệt kê các phiên bản
+  * Danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
 
   | STT | Thể loại | Board game| Phiên bản | Đã cho thuê| Còn lại |
   |-----|----------|-----------|-----------|------------|---------|
@@ -84,7 +96,8 @@ Là danh sách các board game đang được cho thuê
   | 3| Thẻ bài | Uno | Storm | 2 | 1 | 
 
 * Sau khi click vào từng Phiên bản -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
-
+  * Thông tin boardgame: Hiển thị các thông tin về boardgame như MSBG, tên, nội dung cụ thể đối với phiên bản, ghi chú đối với từng boardgame (hư hỏng?)
+  * danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại và tình trạng của các boardgame (Đang cho thuê / kho)
 
   | STT | Thể loại | Board game| Phiên bản | MSBG | Tình trạng | Ghi chú |
   |-----|----------|-----------|-----------|------|------------|---------|
