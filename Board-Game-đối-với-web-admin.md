@@ -1,11 +1,24 @@
 # Board game đăng ký giữ chỗ thuê:
-* Là một danh sách các board game được khách hàng đăng ký giữ chỗ để thuê. 
-  
-  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Giờ tới hạn |
-  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|-------------|
-  | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 10:30 AM| 
-  | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 12:45 PM| 
-  | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 4:15 PM| 
+# 1. Quản lý đặt chỗ
+Là một danh sách các board game được khách hàng đã đặt chỗ để thuê được trình bày danh sách có thể cuộn:
+* Thông tin khách hàng: Bao gồm MSKH, tên khách hàng, địa chỉ email, số điện thoại, v.v.
+* Ngày và giờ đặt chỗ: Hiển thị ngày và giờ khách hàng đã đặt chỗ.
+* Boardgame được đặt chỗ: Tên boardgame mà khách hàng đã đặt chỗ.
+* Số ngày thuê: Số ngày khách hàng cần thuê boardgame
+* Giá thuê và giá cọc được tính dựa trên số ngày thuê
+  * Giá thuê: Là giá để thuê boardgame
+  * Giá cọc: 50% giá thuê và được hoàn trả lại sau khi trả boardgame được trả lại
+  * Tổng tiền thu = Giá thuê + Giá cọc
+* Trạng thái đặt chỗ: Cho biết trạng thái hiện tại của đặt chỗ (ví dụ: chưa xác nhận, đã xác nhận, hủy bỏ, hoàn thành, v.v.).
+* Các ghi chú: Cho phép khách hàng hoặc admin để lại các ghi chú hoặc yêu cầu đặc biệt liên quan đến đặt chỗ.
+* Công cụ tìm kiếm và lọc: Cung cấp các công cụ để tìm kiếm và lọc đặt chỗ dễ dàng, ví dụ: theo ngày, trạng thái, tên khách hàng, v.v.
+* Các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận, hủy, gửi thông báo, v.v.
+
+  | STT | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày | Giờ | Ghi chú | Trạng thái |
+  |-----|------|-----|-------|-----------|-----------|------|--------------|----------|---------|------|-----|---------|------------|
+  | 1 | 12345678 | 0123456789 | 123@gmail.com | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 00/00/0000 |10:30 AM| | Hủy bỏ |
+  | 2| 12345679 | 0123456798 | 124@gmail.com | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 00/00/0000 | 12:45 PM| |Đang đặt chỗ |
+  | 3| 12345698 | 0123546789 | 178@gmail.com | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 00/00/0000|4:15 PM| | Đã thuê thành công|
 
   * Với khách hàng có một **MSHK** và **SĐT**
     * **MSKH**: là 1 dãy 8 số ngẫu nhiên
@@ -22,34 +35,29 @@
       * số thứ tự của boardgame Ma sói thuộc phiên bản mở rộng là 19
       
     => **MSBG** của boardgame Ma sói thuộc phiên bản mở rộng thuộc thể loại ẩn vai trò là 23125919
-  * Số ngày cần thuê boardgame 
-  * Giá thuê và giá cọc được tính dựa trên số ngày thuê
-    * Giá thuê: Là giá để thuê boardgame
-    * Giá cọc: 50% giá thuê và được hoàn trả lại sau khi trả boardgame được trả lại
-    * Tổng tiền thu = Giá thuê + Giá cọc
-  * Giờ giữ chỗ tới hạn.
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c49238ec-8cce-4fe3-891e-f6845fc014ff)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c49238ec-8cce-4fe3-891e-f6845fc014ff)
 
-# Board game đã cho thuê:
-* Là danh sách các board game được cho thuê theo ngày
-
-  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày tới hạn |
-  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|
+# 2. Board game đang cho thuê:
+* Là danh sách các board game đang được cho thuê
+  * Thông tin boardgame: Hiển thị các thông tin về boardgame, bao gồm MSBG, tên boardgame, phiên bản
+  * Thông tin khách hàng: Liệt kê thông tin về khách hàng thuê boardgame, bao gồm MSHK, tên khách hàng, địa chỉ email, số điện thoại, v.v.
+  * Ngày bắt đầu thuê: Hiển thị ngày bắt đầu cho thuê boardgame.
+  * Ngày kết thúc thuê: Hiển thị ngày kết thúc cho thuê boardgame.
+  * Giá thuê
+  * Giá cọc: để biết được số tiền cần trả lại cho khách hàng khi họ tới trả boardgame 
+  
+  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc |
+  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|---------------|
   | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
   | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
   | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
-
-  * Với khách hàng có một **MSHK** và **SĐT**
-  * Với boardgame hiển thị ra **Tên boardgame**, **Phiên bản**, **MSBG** (giả sử mỗi boardgame chỉ thuộc 1 thể loại duy nhất)
-  * Số ngày cần thuê boardgame 
-  * Giá thuê và giá cọc được tính dựa trên số ngày thuê
-  * Ngày tới hạn.
-    * Là ngày phải trả lại bộ boardgame được tính dựa trên ngày thuê + số ngày cần thuê
+* Sau khi click vào từng khách hàng -> xem chi tiết thông tin 
+  * Có thể thực hiện các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận trả, v.v.
 
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/895f4b6a-f181-429e-8123-f7135c332149)
 
-# Board game tới hạn trả:
+# 3. Board game tới hạn trả:
 * Là danh sách các board game cần được trả theo ngày
 
   | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày cho thuê |
@@ -68,7 +76,7 @@
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/fb4daf7c-fde4-4f7d-85c3-62507b2c2432)
 
 
-# Tất cả Board game:
+# 3. Tất cả Board game:
 * Là danh sách số lượng các thể loại đã cho thuê/ còn lại
 
   | STT | Thể loại | Đã cho thuê| Còn lại|
@@ -94,6 +102,7 @@
   | 3| Thẻ bài | Uno | Storm | 2 | 1 | 
 
 * Sau khi click vào từng Phiên bản -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
+
 
   | STT | Thể loại | Board game| Phiên bản | MSBG | Tình trạng | Ghi chú |
   |-----|----------|-----------|-----------|------|------------|---------|
