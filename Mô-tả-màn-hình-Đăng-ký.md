@@ -32,11 +32,11 @@ b./ Mô tả
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Review a property | Button |  | Chuyển đến trang thông tin của cửa hàng.|
-| 2 | Articles | Button |  |  |
-| 3 | About us | Button |  |  |
-| 4 | Contact us | Button |  |  |
-| 5 | Terms and Conditions | Button |  | |
-| 6 | Privacy Policy | Button |  |  |
+| 2 | Articles | Button |  | Chuyển đến trang thông tin của cửa hàng. |
+| 3 | About us | Button |  | Chuyển đến trang thông tin của cửa hàng. |
+| 4 | Contact us | Button |  | Chuyển đến trang thông tin của cửa hàng. |
+| 5 | Terms and Conditions | Button |  | Chuyển đến trang thông tin của cửa hàng. |
+| 6 | Privacy Policy | Button |  | Chuyển đến trang thông tin của cửa hàng. |
 | 7 | Facebook | Button |  | Kết nối đến Facebook của bạn |
 | 8 | Twitter | Button |  | Kết nối đến Twitter của bạn |
 | 9 | Instagram | Button |  | Kết nối đến Instagram của bạn |
