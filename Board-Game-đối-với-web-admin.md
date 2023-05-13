@@ -96,11 +96,28 @@ Là danh sách các board game đang được cho thuê
   | 3| Thẻ bài | Uno | Storm | 2 | 1 | 
 
 * Sau khi click vào từng Phiên bản -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
-  * Thông tin boardgame: Hiển thị các thông tin về boardgame như MSBG, tên, nội dung cụ thể đối với phiên bản, ghi chú đối với từng boardgame (hư hỏng?)
-  * danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại và tình trạng của các boardgame (Đang cho thuê / kho)
+  * Thông tin boardgame: Hiển thị các thông tin về boardgame như MSBG, tên, nội dung cụ thể đối với phiên bản, mô tả
+  * danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại và tình trạng của các boardgame (Đang cho thuê / kho), ghi chú đối với từng boardgame (hư hỏng?)
 
   | STT | Thể loại | Board game| Phiên bản | MSBG | Tình trạng | Ghi chú |
   |-----|----------|-----------|-----------|------|------------|---------|
   | 1 | Thẻ bài | Uno | Mattel | 12546723 | Đang cho thuê | Không |
   | 2 | Thẻ bài | Uno | Mattel | 12546734 | Đang trong kho | Không |
   | 3 | Thẻ bài | Uno | Mattel | 12546712 | Đang trong kho | Thiếu bài | 
+  * Xóa boardgame: Cho phép admin có thể xóa 1 hoặc nhiều bộ boardgame 
+    * Khi click vào xóa boardgame -> Trang cho chọn những boardgame cần được xóa, có thể tìm kiếm và lọc để tìm kiếm dễ dàng hơn
+
+*  Sau khi click vào từng boardgame 
+  * Mô tả boardgame: Cung cấp mô tả ngắn về boardgame để admin và khách hàng có thể hiểu về nó.
+  * Thông tin boardgame: Nếu tình trạng là đang cho thuê, có thêm MSKH, tên khách hàng 
+  ```sh
+  MSBG:
+  Tên:
+  Thể loại:
+  Phiên bản:
+  Tình trạng:
+    MSKH:
+    Tên khách hàng:
+  Ghi chú: 
+  ```
+  * Xóa boardgame đang xem: Cho phép admin xóa boardgame đang được xem trên trang hiện tại
