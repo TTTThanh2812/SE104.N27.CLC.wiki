@@ -1,6 +1,5 @@
-# Board game đăng ký giữ chỗ thuê:
-# 1. Quản lý đặt chỗ
-Là một danh sách các board game được khách hàng đã đặt chỗ để thuê được trình bày danh sách có thể cuộn:
+# 1. Board game đăng ký đặt chỗ thuê
+Là một danh sách các board game được khách hàng đã đặt chỗ để thuê được trình bày danh sách có thể cuộn và click MSKH để kiểm tra từng đăng ký đặt chỗ:
 * Thông tin khách hàng: Bao gồm MSKH, tên khách hàng, địa chỉ email, số điện thoại, v.v.
 * Ngày và giờ đặt chỗ: Hiển thị ngày và giờ khách hàng đã đặt chỗ.
 * Boardgame được đặt chỗ: Tên boardgame mà khách hàng đã đặt chỗ.
@@ -14,11 +13,11 @@ Là một danh sách các board game được khách hàng đã đặt chỗ đ�
 * Công cụ tìm kiếm và lọc: Cung cấp các công cụ để tìm kiếm và lọc đặt chỗ dễ dàng, ví dụ: theo ngày, trạng thái, tên khách hàng, v.v.
 * Các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận, hủy, gửi thông báo, v.v.
 
-  | STT | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày | Giờ | Ghi chú | Trạng thái |
-  |-----|------|-----|-------|-----------|-----------|------|--------------|----------|---------|------|-----|---------|------------|
-  | 1 | 12345678 | 0123456789 | 123@gmail.com | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 00/00/0000 |10:30 AM| | Hủy bỏ |
-  | 2| 12345679 | 0123456798 | 124@gmail.com | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 00/00/0000 | 12:45 PM| |Đang đặt chỗ |
-  | 3| 12345698 | 0123546789 | 178@gmail.com | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 00/00/0000|4:15 PM| | Đã thuê thành công|
+  | STT | MSĐC | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày | Giờ | Ghi chú | Trạng thái |
+  |-----|------|------|-----|-------|-----------|-----------|------|--------------|----------|---------|------|-----|---------|------------|
+  | 1 | |12345678 | 0123456789 | 123@gmail.com | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 00/00/0000 |10:30 AM| | Hủy bỏ |
+  | 2| |12345679 | 0123456798 | 124@gmail.com | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 00/00/0000 | 12:45 PM| |Đang đặt chỗ |
+  | 3| |12345698 | 0123546789 | 178@gmail.com | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 00/00/0000|4:15 PM| | Đã thuê thành công|
 
   * Với khách hàng có một **MSHK** và **SĐT**
     * **MSKH**: là 1 dãy 8 số ngẫu nhiên
@@ -39,42 +38,25 @@ Là một danh sách các board game được khách hàng đã đặt chỗ đ�
   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c49238ec-8cce-4fe3-891e-f6845fc014ff)
 
 # 2. Board game đang cho thuê:
-* Là danh sách các board game đang được cho thuê
-  * Thông tin boardgame: Hiển thị các thông tin về boardgame, bao gồm MSBG, tên boardgame, phiên bản
-  * Thông tin khách hàng: Liệt kê thông tin về khách hàng thuê boardgame, bao gồm MSHK, tên khách hàng, địa chỉ email, số điện thoại, v.v.
-  * Ngày bắt đầu thuê: Hiển thị ngày bắt đầu cho thuê boardgame.
-  * Ngày kết thúc thuê: Hiển thị ngày kết thúc cho thuê boardgame.
-  * Giá thuê
-  * Giá cọc: để biết được số tiền cần trả lại cho khách hàng khi họ tới trả boardgame 
+Là danh sách các board game đang được cho thuê
+ * Thông tin boardgame: Hiển thị các thông tin về boardgame, bao gồm MSBG, tên boardgame, phiên bản
+ * Thông tin khách hàng: Liệt kê thông tin về khách hàng thuê boardgame, bao gồm MSHK, tên khách hàng, địa chỉ email, số điện thoại, v.v.
+ * Ngày bắt đầu thuê: Hiển thị ngày bắt đầu cho thuê boardgame.
+ * Ngày kết thúc thuê: Hiển thị ngày kết thúc cho thuê boardgame.
+ * Giá thuê
+ * Giá cọc: để biết được số tiền cần trả lại cho khách hàng khi họ tới trả boardgame 
+ * Trạng thái: Cho biết trạng thái hiện tại của boardgame đang được cho thuê (Còn hạn, hết hạn)
   
-  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc |
-  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|---------------|
+  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc | Trạng thái |
+  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|---------------|------------|
   | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
   | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
   | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
 * Sau khi click vào từng khách hàng -> xem chi tiết thông tin 
   * Có thể thực hiện các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận trả, v.v.
+  * Nếu boardgame đã hết hạn cho thuê -> Các thông báo và hành động: Cung cấp các tùy chọn để gửi thông báo hoặc thực hiện hành động liên quan đến việc hết thời gian thuê, chẳng hạn như gửi thông báo cho khách hàng về việc trả boardgame, tính phí phạt nếu có, v.v.
 
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/895f4b6a-f181-429e-8123-f7135c332149)
-
-# 3. Board game tới hạn trả:
-* Là danh sách các board game cần được trả theo ngày
-
-  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày cho thuê |
-  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|
-  | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
-  | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
-  | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
-
-  * Với khách hàng có một **MSHK** và **SĐT**
-  * Với boardgame hiển thị ra **Tên boardgame**, **Phiên bản**, **MSBG** (giả sử mỗi boardgame chỉ thuộc 1 thể loại duy nhất)
-  * Số ngày cần thuê boardgame 
-  * Giá thuê và giá cọc được tính dựa trên số ngày thuê
-  * Ngày cho thuê.
-    * Là ngày cho thuê bộ boardgame được tính dựa trên ngày trả thuê - số ngày cần thuê
-
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/fb4daf7c-fde4-4f7d-85c3-62507b2c2432)
-
 
 # 3. Tất cả Board game:
 * Là danh sách số lượng các thể loại đã cho thuê/ còn lại
