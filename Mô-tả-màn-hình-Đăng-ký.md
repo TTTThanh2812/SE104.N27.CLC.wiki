@@ -30,6 +30,7 @@ b./ Mô tả
 
    +) Footer
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
+|--------------|-------|------|-------|------|
 | 1 | Review a property | Button |  | Chuyển đến trang thông tin của cửa hàng.|
 | 2 | Articles | Button |  |  |
 | 3 | About us | Button |  |  |
