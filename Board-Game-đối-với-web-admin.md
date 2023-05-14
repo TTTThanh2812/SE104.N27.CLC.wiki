@@ -129,13 +129,18 @@ Là danh sách các board game đang được cho thuê
    * Mô tả boardgame: Cung cấp mô tả ngắn về boardgame để admin và khách hàng có thể hiểu về nó.
    * Thông tin boardgame: Nếu tình trạng là đang cho thuê, có thêm MSKH, tên khách hàng 
    ```sh
-   MSBG:
-   Tên:
-   Thể loại:
-   Phiên bản:
+   
+   Tên:       Thể loại:       Hình ảnh:
+   Phiên bản:       MSBG:
+   Số lượng người chơi:       Mức độ:       Thời gian:
+   Tác giả:       NXB:       Năm sản xuất:
+   Nội dung:
+   Mô tả:
    Tình trạng:
      MSKH:
      Tên khách hàng:
-   Ghi chú: 
+     Ghi chú: 
    ```
    * Xóa boardgame đang xem: Cho phép admin xóa boardgame đang được xem trên trang hiện tại
+
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/4bfa4245-9f83-4820-83a7-688c54dd3cd8)
