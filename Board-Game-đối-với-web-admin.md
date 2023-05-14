@@ -68,13 +68,22 @@ Là danh sách các board game đang được cho thuê
   | 1 | Xúc sắc | 12 | 9 | 
   | 2| Ẩn vai trò | 2 | 10 | 
   | 3| Thẻ bài | 10 | 6 | 
+
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/f98bcd12-57b0-4cdf-9cdc-f4912045234e)
+
  * Có tùy chọn thêm boardgame mới 
    * Sau khi click vào tùy chọn thêm boardgame mới -> Trang cho phép nhập thông tin boardgame mới cần thuê
       ```sh
       Tên board game:
       Thể loại:
       Phiên bản:
+      Số người chơi:      Mức độ:      Thời gian:
+      Nội dung:
+      Mô tả:
+      Hình ảnh:
       ```
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/32a70e30-ba10-43fc-af78-1ca0c307c831)
+
 * Sau khi click vào từng thể loại 
   * Thông tin thể loại boardgame 
   * danh sách số lượng các boardgame theo thể loại đã cho thuê/ còn lại
@@ -84,6 +93,8 @@ Là danh sách các board game đang được cho thuê
   | 1 | Thẻ bài | Uno | 7 | 2 |
   | 2| Thẻ bài | Mèo nổ | 2 | 1 |
   | 3| Thẻ bài | Bài tây | 1 | 3 | 
+  
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/122fc881-547b-410f-bb2c-c20a2611eaaf)
 
 * Sau khi click vào từng Board game 
   * Thông tin boardgame: Hiển thị các thông tin về boardgame như tên, liệt kê các phiên bản
