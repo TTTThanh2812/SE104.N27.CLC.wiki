@@ -37,6 +37,4 @@ c./ Footer
    +) Giao diện:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/36e179b1-20af-4e9d-bcf6-ff14dfa1b55f)
    +) Mô tả:
-| STT | Tên | Kiểu | Ràng buộc | Chức năng |
-|--------------|-------|------|-------|------|
-| 1 | Mũi tên | Button |  | Hiển thị thông tin của Boardgame |
+       * Đề của boardgame hot, boardgame được khách hàng tìm kiếm nhiều
