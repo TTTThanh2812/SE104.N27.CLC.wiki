@@ -8,9 +8,16 @@
   | 3 | 21346578 | C | 0124365978 | 132@gmail.com |
 
   * Tìm kiếm và lọc khách hàng: Cung cấp chức năng tìm kiếm và lọc khách hàng dựa trên tiêu chí như tên, số điện thoại để thuận tiện cho việc quản lý.
-  * Thêm mới khách hàng: Cho phép admin thêm mới khách hàng vào danh sách. Yêu cầu nhập thông tin chi tiết về khách hàng như tên, số điện thoại, email và các thông tin liên quan khác.
-  * Chỉnh sửa thông tin khách hàng: Cung cấp chức năng cập nhật thông tin chi tiết về khách hàng đã tồn tại trong danh sách. Cho phép chỉnh sửa tên, số điện thoại, email và các thông tin khác của khách hàng.
+  
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/3009929d-2db8-485a-a9d0-9f4f518274e7)
+  
+  * Thêm mới khách hàng: Cho phép admin thêm mới khách hàng vào danh sách. Yêu cầu nhập thông tin chi tiết về khách hàng như tên, số điện thoại, email và các thông tin liên quan khác (MSKH được tự động cấp 1 cách ngẫu nhiên).
+  
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/5847e1d3-c99a-43e6-905a-431afe64f57d)
+
   * Xóa khách hàng: Cho phép xóa khách hàng không cần thiết hoặc không hoạt động khỏi danh sách.
+
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e4438e85-72f9-4546-b8ad-b5a045fd28cd)
 
 * Nếu click vào một khách hàng bất kỳ -> Xem thông tin chi tiết của khách hàng đó
   * Xem chi tiết khách hàng: Màn hình hiển thị thông tin chi tiết bao gồm tên, số điện thoại, địa chỉ, email và các thông tin khác về khách hàng.
@@ -23,6 +30,7 @@
     Địa chỉ: 
     Điểm tích lũy: 123
     ```
+   * Chỉnh sửa thông tin khách hàng: Cung cấp chức năng cập nhật thông tin chi tiết về khách hàng đã tồn tại trong danh sách. Cho phép chỉnh sửa tên, số điện thoại, email và các thông tin khác của khách hàng.
   * Boardgame đang đặt chỗ:
 
     ```sh
