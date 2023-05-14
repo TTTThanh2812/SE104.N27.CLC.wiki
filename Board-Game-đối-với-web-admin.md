@@ -35,7 +35,7 @@ Là một danh sách các board game được khách hàng đã đặt chỗ đ�
       
     => **MSBG** của boardgame Ma sói thuộc phiên bản mở rộng thuộc thể loại ẩn vai trò là 23125919
 
-   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/587fbb96-3354-4fee-8670-fe9102966c6e)
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/7bead6d7-a616-4525-b542-becd311ea7f0)
 
 # 2. Board game đang cho thuê:
 Là danh sách các board game đang được cho thuê
@@ -47,8 +47,8 @@ Là danh sách các board game đang được cho thuê
  * Giá cọc: để biết được số tiền cần trả lại cho khách hàng khi họ tới trả boardgame 
  * Trạng thái: Cho biết trạng thái hiện tại của boardgame đang được cho thuê (Còn hạn, hết hạn, đã trả)
   
-  | STT | MSKH | SĐT | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc | Trạng thái |
-  |-----|------|-----|-----------|-----------|------|--------------|----------|---------|--------------|---------------|------------|
+  | STT | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc | Ghi chú | Trạng thái |
+  |-----|------|-----|-------|-----------|-----------|------|--------------|----------|---------|--------------|---------------|---------|------------|
   | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
   | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
   | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
@@ -56,7 +56,7 @@ Là danh sách các board game đang được cho thuê
   * Có thể thực hiện các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận trả, v.v.
   * Nếu boardgame đã hết hạn cho thuê -> Các thông báo và hành động: Cung cấp các tùy chọn để gửi thông báo hoặc thực hiện hành động liên quan đến việc hết thời gian thuê, chẳng hạn như gửi thông báo cho khách hàng về việc trả boardgame, tính phí phạt nếu có, v.v.
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/895f4b6a-f181-429e-8123-f7135c332149)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/4585a7f7-a5c9-442c-bdab-a979662683f5)
 
 # 3. Tất cả Board game:
 **Giả sử mỗi boardgame chỉ thuộc duy nhất một thể loại**
