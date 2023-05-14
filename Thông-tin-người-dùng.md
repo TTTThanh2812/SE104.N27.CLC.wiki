@@ -3,7 +3,7 @@ a./ Giao diện
    +) Header:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/6fffb776-34e3-4baa-9269-bab70eabcac2)
    +) Content: 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/d31f1be6-2792-4324-84e3-ed9353b5d1c2)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/5885778a-9356-4b49-859a-ebc47656bc92)
    +) Footer:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/36e179b1-20af-4e9d-bcf6-ff14dfa1b55f)
 
@@ -23,8 +23,15 @@ b./ Mô tả
    +) Content: 
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
-| 1 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
-| 2 | Danh sách đơn hàng | Listview |  | Hiển thị các Boardgame đã thuê |
+| 1 | Tên đăng nhập | Label |  | Hiển thị tên đăng nhập của khách hàng |
+| 2 | MSKH | Label |  | Hiển thị mã số của khách hàng |
+| 3 | Họ tên | Label |  | Hiển thị họ và tên của khách hàng |
+| 4 | Số điện thoại | Label |  | Hiển thị số điện thoại của khách hàng |
+| 5 | Email | Label |  | Hiển thị địa chỉ Email của khách hàng |
+| 6 | Điểm tích lũy | Label |  | Hiển thị điểm tích lũy của khách hàng |
+| 7 | Đổi mật khẩu | Button |  | Chuyển đến màn hình Đổi mật khẩu để thay đổi mật khẩu |
+| 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
+| 9 | Danh sách đơn hàng | Listview |  | Hiển thị các Boardgame đã thuê |
 
    +) Footer
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
