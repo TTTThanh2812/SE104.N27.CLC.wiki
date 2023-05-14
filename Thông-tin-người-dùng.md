@@ -17,7 +17,7 @@ b./ Content:
 
    +) Giao diện:
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/1e1ad2a0-d8f7-46df-8937-91d846fccda3)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/aa97958c-02ad-4c02-850c-46d83b1f57c8)
 
    +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
@@ -28,9 +28,10 @@ b./ Content:
 | 4 | Số điện thoại | Label |  | Hiển thị số điện thoại của khách hàng |
 | 5 | Email | Label |  | Hiển thị địa chỉ Email của khách hàng |
 | 6 | Điểm tích lũy | Label |  | Hiển thị điểm tích lũy của khách hàng |
+| 6 | Địa chỉ | Label |  | Hiển thị địa chỉ của khách hàng |
 | 7 | Đổi mật khẩu | Button |  | Chuyển đến màn hình Đổi mật khẩu để thay đổi mật khẩu |
 | 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
-| 9 | Danh sách đơn hàng | Listview |  | Hiển thị các Boardgame đã thuê |
+| 9 | Danh sách đơn hàng | Listview |  | Hiển thị tên, số ngày, ngày thuê, ngày trả, giá của các Boardgame đã thuê |
 
 c./ Footer
 
