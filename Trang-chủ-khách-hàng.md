@@ -1,4 +1,5 @@
-![Thiết kế](https://drive.google.com/file/d/1EZUSSpOIXTftbw53k7ChvFjUrTaiy9LQ/view?usp=share_link)
+
+![Home](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/3ffb5456-41f0-4383-bb5a-563ffe655a4a)
 
 # Header
 Các button chuyển trang
