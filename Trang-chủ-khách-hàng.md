@@ -1,5 +1,6 @@
 
-![Home](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/3ffb5456-41f0-4383-bb5a-563ffe655a4a)
+![Home (1)](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/40feae15-d369-45c1-91a9-6b9bb1f52212)
+
 
 ## Header
 Các button chuyển trang
@@ -8,6 +9,7 @@ Các button chuyển trang
    - Tài khoản: chuyển đến trang Tài khoản người dùng
    - Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
    - Đăng nhập
+Hiển thị thông báo 
 
 ## Tìm kiếm board game
  Tìm kiếm board game theo tên
