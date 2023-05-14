@@ -1,15 +1,8 @@
-a./ Giao diện
+a./ Header
 
-   +) Header:
+   +) Giao diện:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/6fffb776-34e3-4baa-9269-bab70eabcac2)
-   +) Content: 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/1e1ad2a0-d8f7-46df-8937-91d846fccda3)
-   +) Footer:
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/36e179b1-20af-4e9d-bcf6-ff14dfa1b55f)
-
-b./ Mô tả
-
-   +) Header:
+   +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Home | Button |  | Chuyển sang tab Home |
@@ -20,7 +13,13 @@ b./ Mô tả
 | 6 | Tìm kiếm | Textbox | Nhập kí tự | Nhập thông tin Boardgame cần tìm kiếm |
 | 7 | Search | Button |  | Thực hiện tìm kiếm Boardgame cần tìm |
 
-   +) Content: 
+b./ Content: 
+
+   +) Giao diện:
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/1e1ad2a0-d8f7-46df-8937-91d846fccda3)
+
+   +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Tên đăng nhập | Label |  | Hiển thị tên đăng nhập của khách hàng |
@@ -33,7 +32,11 @@ b./ Mô tả
 | 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
 | 9 | Danh sách đơn hàng | Listview |  | Hiển thị các Boardgame đã thuê |
 
-   +) Footer
+c./ Footer
+
+   +) Giao diện:
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/36e179b1-20af-4e9d-bcf6-ff14dfa1b55f)
+   +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Mũi tên | Button |  | Hiển thị thông tin của Boardgame |
