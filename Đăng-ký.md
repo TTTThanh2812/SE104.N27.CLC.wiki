@@ -1,4 +1,4 @@
-a./ Header
+# a./ Header
 
    +) Giao diện:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/11b8245b-f226-4fd9-ac29-0819e620fb2f)
@@ -11,7 +11,7 @@ a./ Header
 | 4 | Rules | Button |  | Chuyển sang tab Rules | 
 | 5 | Log in | Button |  | Chuyển sang tab đăng nhập | 
 
-b./ Content
+# b./ Content
 
    +) Giao diện:
 
@@ -27,7 +27,7 @@ b./ Content
 | 5 | Submit | Textbox| Nhập kí tự | Thực hiện đăng kí tài khoản |
 | 6 | Sign in | Textbox|  | Chuyển sang tab đăng nhập |
 
-c./ Footer:
+# c./ Footer
 
    +) Giao diện:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/6d7064d1-c776-4f5a-8054-4c0712f515a3)
