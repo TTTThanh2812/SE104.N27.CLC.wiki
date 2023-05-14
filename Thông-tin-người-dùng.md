@@ -3,7 +3,7 @@ a./ Giao diện
    +) Header:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/6fffb776-34e3-4baa-9269-bab70eabcac2)
    +) Content: 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/5885778a-9356-4b49-859a-ebc47656bc92)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/1e1ad2a0-d8f7-46df-8937-91d846fccda3)
    +) Footer:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/36e179b1-20af-4e9d-bcf6-ff14dfa1b55f)
 
