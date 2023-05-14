@@ -7,6 +7,7 @@ Các button chuyển trang
  - Tài khoản: chuyển đến trang Tài khoản người dùng
  - Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
  - Đăng nhập
+ - Đăng nhập Hiển thị thông báo
 
 ## Hiển thị các boardgame của thể loại
  - Mỗi trang hiển thị 12 boardgame, mỗi dòng hiển thị 3 boardgame (số lượng trang tuỳ thuộc vào số lượng thể loại)
