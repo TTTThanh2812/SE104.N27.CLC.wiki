@@ -10,6 +10,7 @@ Khi người dùng chọn vào boardgame, màn hình thông tin boardgame đư�
      + Tài khoản: chuyển đến trang Tài khoản người dùng
      + Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
      + Đăng nhập 
+     + Đăng nhập Hiển thị thông báo
 
 ## Tìm kiếm boardgame
    Khách hàng tiềm kiếm theo tên của boardgame khi chọn sẽ hiển thị thông tin của boardgame
