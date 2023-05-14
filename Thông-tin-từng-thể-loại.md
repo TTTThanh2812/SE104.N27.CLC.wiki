@@ -1,5 +1,6 @@
 
-![Thiết kế](https://drive.google.com/file/d/1_9fyCQse0lBDCzAPDb2V_WpqAN9WVk79/view?usp=sharing)
+![z4342247367995_1044215b5bba044562e4a2a24a379254](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/9e79bf0e-95b4-49d0-b29f-0269382ed055)
+
 Khi người dùng chọn vào board game, màn hình thông tin board game được hiển thị
 # Header
 - Các button chuyển trang 
