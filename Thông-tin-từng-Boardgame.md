@@ -1,0 +1,35 @@
+
+![Detail Category](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/fe6ab427-cb7b-4921-ba17-4a87c93a1295)
+
+
+Khi người dùng chọn vào boardgame, màn hình thông tin boardgame được hiển thị
+## Header
+- Các button chuyển trang 
+     + Trang chủ: chuyển đến Trang chủ của web
+     + Thể loại: chuyển đến trang thể loại
+     + Tài khoản: chuyển đến trang Tài khoản người dùng
+     + Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
+     + Đăng nhập 
+
+## Tìm kiếm boardgame
+   Khách hàng tiềm kiếm theo tên của boardgame khi chọn sẽ hiển thị thông tin của boardgame
+
+## Hiển thị thông tin boardgame
+ - Tên boardgame
+ - Đánh giá: lượng đánh giá trung bình của người dùng (tối đa 5.0)
+ - Giá thuê: Giá do admin nhập
+ - Số lượng hiện có
+ - Trạng thái: các trạng thái được cập nhật từ web admin ()
+ - Mô tả: Mô tả sơ lượt về boardgame ( thể loại, phiên bản, bối cảnh)
+ - Luật chơi: luật chơi của từng loại boardgame (số lượng người chơi,...)
+ - Số lượt thích
+ - Số lượt không thích
+ - Nút thuê: chuyển đến màn hình thuê boardgame
+
+## Đánh giá của người thuê trước
+ - Tên của người đánh giá
+ - Đánh giá
+ - Bình luận: khách hàng có thể xem tất cả bình luận về boardgame
+
+## Đề cử các boardgame
+ - Đề của boardgame hot, boardgame được khách hàng tìm kiếm nhiều
