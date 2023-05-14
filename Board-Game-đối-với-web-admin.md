@@ -35,7 +35,7 @@ Là một danh sách các board game được khách hàng đã đặt chỗ đ�
       
     => **MSBG** của boardgame Ma sói thuộc phiên bản mở rộng thuộc thể loại ẩn vai trò là 23125919
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c49238ec-8cce-4fe3-891e-f6845fc014ff)
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/587fbb96-3354-4fee-8670-fe9102966c6e)
 
 # 2. Board game đang cho thuê:
 Là danh sách các board game đang được cho thuê
