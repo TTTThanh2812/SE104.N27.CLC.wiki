@@ -78,11 +78,11 @@ Là danh sách các board game đang được cho thuê
       Thể loại:
       Phiên bản:
       Số người chơi:      Mức độ:      Thời gian:
-      Nội dung:
       Mô tả:
+      Luật chơi:
       Hình ảnh:
       ```
-   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/68a89963-fe9d-4e3c-8ff6-d04b02bc4040)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/409de712-4862-4c67-a5c3-3696c08133e3)
 
 * Sau khi click vào từng thể loại 
   * Thông tin thể loại boardgame 
@@ -134,8 +134,8 @@ Là danh sách các board game đang được cho thuê
    Phiên bản:       MSBG:
    Số lượng người chơi:       Mức độ:       Thời gian:
    Tác giả:       NXB:       Năm sản xuất:
-   Nội dung:
    Mô tả:
+   Luật chơi:
    Tình trạng:
      MSKH:
      Tên khách hàng:
@@ -143,4 +143,4 @@ Là danh sách các board game đang được cho thuê
    ```
    * Xóa boardgame đang xem: Cho phép admin xóa boardgame đang được xem trên trang hiện tại
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/4bfa4245-9f83-4820-83a7-688c54dd3cd8)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/b2eb29f6-5d3b-4eec-bade-2879ceb82db9)
