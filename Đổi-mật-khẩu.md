@@ -20,3 +20,4 @@ Các button chuyển trang
 - Lưu mật khẩu và chuyển đến trang tài khoản
 
 # Footer
+Địa chỉ, email, số điện thoại,...
