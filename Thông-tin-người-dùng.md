@@ -36,6 +36,6 @@ b./ Content:
 c./ Footer
 
    +) Giao diện:
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/36e179b1-20af-4e9d-bcf6-ff14dfa1b55f)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/7846972b-fd72-4796-ad27-f0aad95b3a37)
    +) Mô tả:
        * Đề của boardgame hot, boardgame được khách hàng tìm kiếm nhiều
