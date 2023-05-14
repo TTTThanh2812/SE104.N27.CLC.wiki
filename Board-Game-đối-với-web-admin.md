@@ -117,8 +117,13 @@ Là danh sách các board game đang được cho thuê
   | 1 | Thẻ bài | Uno | Mattel | 12546723 | Đang cho thuê | Không |
   | 2 | Thẻ bài | Uno | Mattel | 12546734 | Đang trong kho | Không |
   | 3 | Thẻ bài | Uno | Mattel | 12546712 | Đang trong kho | Thiếu bài | 
+
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/7c316ae4-be0b-40a0-af6b-ad3ca229f430)
+  
   * Xóa boardgame: Cho phép admin có thể xóa 1 hoặc nhiều bộ boardgame 
     * Khi click vào xóa boardgame -> Trang cho chọn những boardgame cần được xóa, có thể tìm kiếm và lọc để tìm kiếm dễ dàng hơn
+    
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/eae522d4-f808-4a0e-8994-7350105a4dab)
 
 *  Sau khi click vào từng boardgame 
    * Mô tả boardgame: Cung cấp mô tả ngắn về boardgame để admin và khách hàng có thể hiểu về nó.
