@@ -1,15 +1,8 @@
-a./ Giao diện
+a./ Header
 
-   +) Header:
+   +) Giao diện:
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/11b8245b-f226-4fd9-ac29-0819e620fb2f)
-   +) Content: 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/ca3608e0-1f63-4be8-af52-24cfbe4da15a)
-   +) Footer:
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/6d7064d1-c776-4f5a-8054-4c0712f515a3)
-
-b./ Mô tả
-
-   +) Header:
+   +) Mô tả: 
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Home | Button |  | Chuyển sang tab Home |
@@ -18,7 +11,13 @@ b./ Mô tả
 | 4 | Rules | Button |  | Chuyển sang tab Rules | 
 | 5 | Log in | Button |  | Chuyển sang tab đăng nhập | 
 
-   +) Content: 
+b./ Content 
+
+   +) Giao diện:
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/ca3608e0-1f63-4be8-af52-24cfbe4da15a)
+
+   +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Địa chỉ Email | Textbox| Nhập kí tự | Nhập địa chỉ Email |
@@ -28,7 +27,11 @@ b./ Mô tả
 | 5 | Quên mật khẩu | Button|  |  |
 | 6 | Sign up | Textbox|  | Chuyển sang tab đăng ký |
 
-   +) Footer
+c./ Footer:
+
+   +) Giao diện:
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/6d7064d1-c776-4f5a-8054-4c0712f515a3)
+   +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Review a property | Button |  | Chuyển đến trang thông tin của cửa hàng.|
