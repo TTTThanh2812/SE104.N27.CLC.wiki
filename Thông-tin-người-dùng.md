@@ -17,7 +17,7 @@ b./ Mô tả
 | 3 | Your Account | Button |  | Chuyển sang tab Your account |
 | 4 | Rules | Button |  | Chuyển sang tab Rules | 
 | 5 | Log in | Button |  | Chuyển sang tab đăng nhập | 
-| 6 | Tìm kiếm | Button | Nhập kí tự | Nhập thông tin Boardgame cần tìm kiếm |
+| 6 | Tìm kiếm | Textbox | Nhập kí tự | Nhập thông tin Boardgame cần tìm kiếm |
 | 7 | Search | Button |  | Thực hiện tìm kiếm Boardgame cần tìm |
 
    +) Content: 
