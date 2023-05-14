@@ -82,7 +82,7 @@ Là danh sách các board game đang được cho thuê
       Mô tả:
       Hình ảnh:
       ```
-   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/32a70e30-ba10-43fc-af78-1ca0c307c831)
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/68a89963-fe9d-4e3c-8ff6-d04b02bc4040)
 
 * Sau khi click vào từng thể loại 
   * Thông tin thể loại boardgame 
@@ -94,7 +94,7 @@ Là danh sách các board game đang được cho thuê
   | 2| Thẻ bài | Mèo nổ | 2 | 1 |
   | 3| Thẻ bài | Bài tây | 1 | 3 | 
   
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/122fc881-547b-410f-bb2c-c20a2611eaaf)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/b5c1748b-c206-40b4-8d55-af20cecd70d6)
 
 * Sau khi click vào từng Board game 
   * Thông tin boardgame: Hiển thị các thông tin về boardgame như tên, liệt kê các phiên bản
@@ -105,6 +105,8 @@ Là danh sách các board game đang được cho thuê
   | 1 | Thẻ bài | Uno | Mattel | 3 | 0 |
   | 2| Thẻ bài | Uno | Battle | 2 | 1 |
   | 3| Thẻ bài | Uno | Storm | 2 | 1 | 
+
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/f69605a3-aa6a-453c-a90b-409adcc5bbd7)
 
 * Sau khi click vào từng Phiên bản -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
   * Thông tin boardgame: Hiển thị các thông tin về boardgame như MSBG, tên, nội dung cụ thể đối với phiên bản, mô tả
