@@ -30,32 +30,49 @@
     Địa chỉ: 
     Điểm tích lũy: 123
     ```
-   * Chỉnh sửa thông tin khách hàng: Cung cấp chức năng cập nhật thông tin chi tiết về khách hàng đã tồn tại trong danh sách. Cho phép chỉnh sửa tên, số điện thoại, email và các thông tin khác của khách hàng.
+  
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/0dff56b2-a0f6-47c9-a74a-5c006b510620)
+ 
+  * Chỉnh sửa thông tin khách hàng: Cung cấp chức năng cập nhật thông tin chi tiết về khách hàng đã tồn tại trong danh sách. Cho phép chỉnh sửa tên, số điện thoại, email và các thông tin khác của khách hàng.
+
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/d34df55f-aa92-4927-a7fc-5aa08db933cb)
+
   * Boardgame đang đặt chỗ:
 
     ```sh
-    Tên boardgame: 
-    Phiên bản: 
+    MSBG:        Tên boardgame: 
+    Thể loại:        Phiên bản: 
     Số ngày thuê:
+    Tiền thuê:        Tiền cọc:
+    Ngày đặt chỗ:        Giờ đặt chỗ:
+    Ghi chú:
     ```
+
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/36149359-5c8f-4ff6-ac71-6198032ec2aa)
+
   * Boardgame đăng thuê:
 
     ```sh
-    MSBG:
-    Tên boardgame: 
-    Phiên bản: 
+    MSBG:        Tên boardgame: 
+    Thể loại:        Phiên bản: 
     Số ngày thuê:
-    Tiền thuê:
-    Tiền cọc:
-    Ngày bắt đầu thuê:
-    Ngày hết hạn thuê:
-    Số ngày thuê còn lại:
+    Tiền thuê:        Tiền cọc:
+    Ngày bắt đầu thuê:        Ngày hết hạn thuê:
+    Số ngày thuê còn lại:        Tiền phạt:
+    Ghi chú:
     ```
+
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/54518a9b-79c8-4742-9152-e2bbae8758c9)
 
   * Lịch sử thuê khách hàng: Hiển thị lịch sử đã thuê của khách hàng, bao gồm thông tin về thuê boardgame, tiền thuê, tiền cọc, tiền phạt số ngày, ngày thuê, ngày trả. Điều này giúp admin theo dõi và xem lại lịch sử thuê của khách hàng.
 
-    | STT | MSBG | Board game | Phiên bản | Tiền thuê | Tiền cọc | Tiền phạt | Số ngày thuê | Ngày thuê | Ngày trả |
-    |-----|------|------------|-----------|-----------|----------|-----------|--------------|-----------|----------|
-    | 1 | 23125919 | Ma sói | Mở rộng | 100.000 VND| 50.000 VND | 0.000 VND |3 ngày | 11/05/2023 | 14/05/2023 |
-    | 2 | 12546723 | Uno | Mattel | 200.000 VND | 100.000 VND | 30.000 VND | 7 ngày | 15/05/2023 | 23/05/2023 | 
-    | 3 | 23125045 | Ma sói | Cơ bản | 50.000 VND | 25.000 VND | 0.000 VND | 2 ngày | 25/05/2023 | 27/05/2023 | 
+    | STT | MSBG | Board game | Phiên bản | Tiền thuê | Tiền cọc | Tiền phạt | Số ngày thuê | Ngày thuê | Ngày trả | Ghi chú |
+    |-----|------|------------|-----------|-----------|----------|-----------|--------------|-----------|----------|---------|
+    | 1 | 23125919 | Ma sói | Mở rộng | 100.000 VND| 50.000 VND | 0.000 VND |3 ngày | 11/05/2023 | 14/05/2023 | |
+    | 2 | 12546723 | Uno | Mattel | 200.000 VND | 100.000 VND | 30.000 VND | 7 ngày | 15/05/2023 | 23/05/2023 | |
+    | 3 | 23125045 | Ma sói | Cơ bản | 50.000 VND | 25.000 VND | 0.000 VND | 2 ngày | 25/05/2023 | 27/05/2023 | |
+
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/43a9f513-3656-434e-b3e4-2ce927215e20)
+
+## Tổng quát với 1 khách hàng
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e5d62ae7-ffe0-4085-94fd-c90278bc5b42)
