@@ -11,6 +11,12 @@ Các button chuyển trang
    - Đăng nhập
 
 # Nhập thông tin đổi mật khẩu
-- Nhập th
+- Nhập tên đăng nhập
+- Email
+- Mật khẩu
+- Xác nhận mật khẩu
+
+# Button lưu thay đổi
+- Lưu mật khẩu và chuyển đến trang tài khoản
 
 # Footer
