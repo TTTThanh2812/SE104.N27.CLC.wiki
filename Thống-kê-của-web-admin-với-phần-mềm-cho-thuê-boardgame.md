@@ -24,7 +24,3 @@
  * Tổng kết lợi nhuận dựa trên doanh thu và chi phí liên quan như mua boardgame mới, hư hỏng, v.v.
  * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
 
-# 5. Thống kê đánh giá và phản hồi:
- * Hiển thị thống kê về đánh giá và phản hồi từ khách hàng.
- * Tổng kết số lượng đánh giá, điểm đánh giá trung bình, và phản hồi tích cực hoặc tiêu cực.
- * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
