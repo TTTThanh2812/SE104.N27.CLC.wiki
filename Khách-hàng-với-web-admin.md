@@ -20,6 +20,7 @@
     Họ và tên: A
     Số điện thoại: 0123456789
     Email: 123@gmail.com
+    Địa chỉ: 
     Điểm tích lũy: 123
     ```
   * Boardgame đang đặt chỗ:
