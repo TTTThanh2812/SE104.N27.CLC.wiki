@@ -10,8 +10,9 @@ Các button chuyển trang
    - Đăng nhập
 Hiển thị thông báo 
 
-## Tìm kiếm board game
- Tìm kiếm board game theo tên
+## Tìm kiếm boardgame
+ - Tìm kiếm boardgame theo tên
+ - Hiển thị boardgame có tên đã tìm
 
 ## Hiển thị các thể loại hot
  - Hiển thị 3 board game của mỗi thể loạ.
