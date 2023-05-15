@@ -71,7 +71,7 @@ Là danh sách các board game đang được cho thuê
 
   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/3bfa73e4-5941-4902-b395-6ff9da00deda)
 
- * Có tùy chọn thêm boardgame mới 
+ * Có tùy chọn thêm boardgame mới khi có boardgame được nhập về
    * Sau khi click vào tùy chọn thêm boardgame mới -> Trang cho phép nhập thông tin boardgame mới cần thuê
       ```sh
       Tên board game:
@@ -124,7 +124,7 @@ Là danh sách các board game đang được cho thuê
 
   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/ffd24db1-6100-40b0-b57b-7fb4599717ef)
   
-  * Xóa boardgame: Cho phép admin có thể xóa 1 hoặc nhiều bộ boardgame 
+  * Xóa boardgame: Cho phép admin có thể xóa 1 hoặc nhiều bộ boardgame (Khi 1 boardgame bị hư hỏng, mất nhiều bộ phận)
     * Khi click vào xóa boardgame -> Trang cho chọn những boardgame cần được xóa, có thể tìm kiếm và lọc để tìm kiếm dễ dàng hơn
     
     ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/fa29657c-d879-4c0e-9c74-aeafd91b6723)
