@@ -82,6 +82,10 @@ Là danh sách các board game đang được cho thuê
       Luật chơi:
       Hình ảnh:
       ```
+   * Kiểu dữ liệu với mỗi thành phần 
+     * Tên board game, thể loại, phiên bản, mô tả, luật chơi: Text
+     * Số người chơi, mức độ, thời gian: Number
+     * Hình ảnh: file ảnh
   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/22a473f5-ffd8-4366-8f35-c3caab4d72d6)
 
 * Sau khi click vào từng thể loại 
