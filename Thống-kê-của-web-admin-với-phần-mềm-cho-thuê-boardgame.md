@@ -18,7 +18,7 @@
    * Thống kê số lượng đặt chỗ theo thể loại boardgame.
  * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
 
-   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c3e2baf5-63de-434c-bcf6-96cf959a2a93)
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/1515c7ab-dc44-4a1e-a2a5-ad7b62a78688)
 
 
 # 3. Thống kê khách hàng:
