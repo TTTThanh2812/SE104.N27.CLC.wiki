@@ -9,15 +9,15 @@
 
   * Tìm kiếm và lọc khách hàng: Cung cấp chức năng tìm kiếm và lọc khách hàng dựa trên tiêu chí như tên, số điện thoại để thuận tiện cho việc quản lý.
   
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/3009929d-2db8-485a-a9d0-9f4f518274e7)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/5b7c5e5a-9478-4a9e-9d12-0816b3b7f6a2)
   
   * Thêm mới khách hàng: Cho phép admin thêm mới khách hàng vào danh sách. Yêu cầu nhập thông tin chi tiết về khách hàng như tên, số điện thoại, email và các thông tin liên quan khác (MSKH được tự động cấp 1 cách ngẫu nhiên).
   
-    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/5847e1d3-c99a-43e6-905a-431afe64f57d)
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/3afde8a7-96fd-445f-bb5c-0722bcb58f07)
 
   * Xóa khách hàng: Cho phép xóa khách hàng không cần thiết hoặc không hoạt động khỏi danh sách.
 
-    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e4438e85-72f9-4546-b8ad-b5a045fd28cd)
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/23b5b7f3-707f-429b-bf0f-ebd996c3681f)
 
 * Nếu click vào một khách hàng bất kỳ -> Xem thông tin chi tiết của khách hàng đó
   * Xem chi tiết khách hàng: Màn hình hiển thị thông tin chi tiết bao gồm tên, số điện thoại, địa chỉ, email và các thông tin khác về khách hàng.
@@ -31,12 +31,11 @@
     Điểm tích lũy: 123
     ```
   
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/0dff56b2-a0f6-47c9-a74a-5c006b510620)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/7f7fbfff-1118-415f-8aba-863fb0da2479)
  
   * Chỉnh sửa thông tin khách hàng: Cung cấp chức năng cập nhật thông tin chi tiết về khách hàng đã tồn tại trong danh sách. Cho phép chỉnh sửa tên, số điện thoại, email và các thông tin khác của khách hàng.
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/d34df55f-aa92-4927-a7fc-5aa08db933cb)
-
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e747f473-ec12-4e4f-bb90-d94f43ba1080)
   * Boardgame đang đặt chỗ:
 
     ```sh
@@ -48,7 +47,7 @@
     Ghi chú:
     ```
 
-    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/36149359-5c8f-4ff6-ac71-6198032ec2aa)
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/636ebefa-8d6f-47b2-ba57-ad8673e6e435)
 
   * Boardgame đăng thuê:
 
@@ -62,7 +61,7 @@
     Ghi chú:
     ```
 
-    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/54518a9b-79c8-4742-9152-e2bbae8758c9)
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/748cfe15-b0e0-4cd7-bc5e-1a71645adb9e)
 
   * Lịch sử thuê khách hàng: Hiển thị lịch sử đã thuê của khách hàng, bao gồm thông tin về thuê boardgame, tiền thuê, tiền cọc, tiền phạt số ngày, ngày thuê, ngày trả. Điều này giúp admin theo dõi và xem lại lịch sử thuê của khách hàng.
 
@@ -72,7 +71,7 @@
     | 2 | 12546723 | Uno | Mattel | 200.000 VND | 100.000 VND | 30.000 VND | 7 ngày | 15/05/2023 | 23/05/2023 | |
     | 3 | 23125045 | Ma sói | Cơ bản | 50.000 VND | 25.000 VND | 0.000 VND | 2 ngày | 25/05/2023 | 27/05/2023 | |
 
-    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/43a9f513-3656-434e-b3e4-2ce927215e20)
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e07febfd-0358-4aaa-9fbe-ec007c213aaa)
 
 ## Tổng quát với 1 khách hàng
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e5d62ae7-ffe0-4085-94fd-c90278bc5b42)
