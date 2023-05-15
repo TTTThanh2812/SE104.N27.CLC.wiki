@@ -1,7 +1,10 @@
 # 1. Báo cáo doanh thu:
- * Hiển thị báo cáo tổng doanh thu từ việc cho thuê boardgame trong một khoảng thời gian cụ thể (ví dụ: theo ngày, tuần, tháng, quý, năm).
- * Biểu đồ hoặc biểu đồ cột để trực quan hóa doanh thu theo thời gian.
- * Thông tin chi tiết về các giao dịch, thuê boardgame và số tiền thu được.
+ * Hiển thị báo cáo tổng doanh thu từ việc cho thuê boardgame theo thể loại.
+ * Biểu đồ hoặc biểu đồ cột để trực quan hóa doanh thu theo thể loại.
+ * Thông tin chi tiết về các boardgame có doanh thu cao nhất, thấp nhất và doanh thu trung bình của từng thể loại.
+ 
+ ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/53366c1b-623a-4188-b0a1-16770e69e267)
+
 
 # 2. Thống kê boardgame:
  * Thống kê sử dụng boardgame:
@@ -15,12 +18,22 @@
    * Thống kê số lượng đặt chỗ theo thời gian, boardgame, hoặc khách hàng.
  * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
 
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c3e2baf5-63de-434c-bcf6-96cf959a2a93)
+
+
 # 3. Thống kê khách hàng:
- * Hiển thị thống kê về khách hàng như số lượng khách hàng thuê theo ngày, số lượng đăng ký mới, số lượng khách hàng trung bình, v.v.
- * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
+ * Hiển thị thống kê về khách hàng như số lượng khách hàng thuê theo tháng, , v.v.
+ * Biểu đồ trực quan hóa thông tin như số lượng thuê, số lượng đăng ký mới, số lượng khách hàng trung bình.
+ 
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/56a520f2-1f8e-4a08-a5bc-279dd9e1ec82)
+
 
 # 4. Báo cáo lợi nhuận:
  * Hiển thị báo cáo về lợi nhuận thu được từ việc cho thuê boardgame.
  * Tổng kết lợi nhuận dựa trên doanh thu và chi phí liên quan như mua boardgame mới, hư hỏng, v.v.
- * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
+ * Biểu đồ cột để trực quan hóa thông tin như boardgame có lợi nhuận cao nhất và thấp nhất của từng thể loại.
+ * Biểu đồ đường thể hiện lợi nhuận trung bình của từng thể loại
+ * Biểu đồ tròn thể hiện % lợi nhuận cảu từng thể loại
+  
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/62b5f603-2614-4717-a224-c9bb89a33cfd)
 
