@@ -20,6 +20,12 @@ Khi người dùng chọn vào boardgame, màn hình thông tin boardgame đư�
  - Đánh giá: lượng đánh giá trung bình của người dùng (tối đa 5.0)
  - Giá thuê: Giá do admin nhập
  - Số lượng hiện có
+ - Thời gian chơi board game
+ - Mức độ (Khó, dễ,...)
+ - Số lượng người chơi 
+ - Tác giả
+ - Nhà xuất bản
+ - Năm xuất bản
  - Trạng thái: các trạng thái được cập nhật từ web admin ()
  - Mô tả: Mô tả sơ lượt về boardgame ( thể loại, phiên bản, bối cảnh)
  - Luật chơi: luật chơi của từng loại boardgame (số lượng người chơi,...)
