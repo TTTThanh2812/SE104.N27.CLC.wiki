@@ -1,5 +1,5 @@
 
-![Detail Category](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/fe6ab427-cb7b-4921-ba17-4a87c93a1295)
+![Detail Category](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/67d1faf4-1729-4f42-b6b0-e8009f09f14a)
 
 
 Khi người dùng chọn vào boardgame, màn hình thông tin boardgame được hiển thị
@@ -34,3 +34,4 @@ Khi người dùng chọn vào boardgame, màn hình thông tin boardgame đư�
 
 ## Đề cử các boardgame
  - Đề của boardgame hot, boardgame được khách hàng tìm kiếm nhiều
+ - Mỗi board game hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, số lượt đánh giá (có thể xem thêm thông tin bằng cách nhấn vào board game đó)
