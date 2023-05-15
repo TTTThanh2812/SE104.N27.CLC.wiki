@@ -1,6 +1,5 @@
 
-![Home (1)](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/40feae15-d369-45c1-91a9-6b9bb1f52212)
-
+![Indexpage](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/52ad8319-49b0-48df-b356-07305b7359c5)
 
 ## Header
 Các button chuyển trang
@@ -16,7 +15,7 @@ Hiển thị thông báo
 
 ## Hiển thị các thể loại hot
  - Hiển thị 3 board game của mỗi thể loạ.
- - Mỗi board game hiển thị ảnh, tên đánh giá (có thể xem thêm thông tin  bằng cách nhấn vào board game đó)
+ - Mỗi board game hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, số lượt đánh giá (có thể xem thêm thông tin bằng cách nhấn vào board game đó)
  - Nhấn vào tên thể loại xem thêm nhiều board game thuộc thể loại đó (chuyển đến trang thể loại
  - Button "Xem tất cả": chuyển đến trang Thể loại
 
