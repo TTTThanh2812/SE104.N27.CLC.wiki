@@ -35,7 +35,7 @@ Là một danh sách các board game được khách hàng đã đặt chỗ đ�
       
     => **MSBG** của boardgame Ma sói thuộc phiên bản mở rộng thuộc thể loại ẩn vai trò là 23125919
 
-   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/7bead6d7-a616-4525-b542-becd311ea7f0)
+   ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/ac488acb-12ac-4ebe-a122-46d01d9e3c8a)
 
 # 2. Board game đang cho thuê:
 Là danh sách các board game đang được cho thuê
@@ -49,27 +49,27 @@ Là danh sách các board game đang được cho thuê
   
   | STT | MSKH | SĐT | Email | Boardgame | Phiên bản | MSBG | Số ngày thuê | Giá thuê | Giá cọc | Ngày bắt đầu | Ngày kết thúc | Ghi chú | Trạng thái |
   |-----|------|-----|-------|-----------|-----------|------|--------------|----------|---------|--------------|---------------|---------|------------|
-  | 1 | 12345678 | 0123456789 | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 
-  | 2| 12345679 | 0123456798 | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 
-  | 3| 12345698 | 0123546789 | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 
+  | 1 | 12345678 | 0123456789 | 123@gmail.com | Ma sói | Mở rộng | 23125919 | 3 ngày | 100.000 VND | 50.000 VND | 14/05/2023 | 17/05/2023 | | Đang thuê |
+  | 2| 12345679 | 0123456798 | 123@gmail.com | Ma sói | Cơ bản | 23125045 | 2 ngày | 50.000 VND | 25.000 VND | 13/05/2023 | 15/05/2023 | | Quá hạn |
+  | 3| 12345698 | 0123546789 | 123@gmail.com | Uno | Mattel | 12546723 | 7 ngày | 200.000 VND | 100.000 VND | 18/05/2023 | 25/05/2023 | | Đã trả |
 * Sau khi click vào từng khách hàng -> xem chi tiết thông tin 
   * Có thể thực hiện các thao tác: Cung cấp các tùy chọn cho admin như xem chi tiết, chỉnh sửa, xác nhận trả, v.v.
   * Nếu boardgame đã hết hạn cho thuê -> Các thông báo và hành động: Cung cấp các tùy chọn để gửi thông báo hoặc thực hiện hành động liên quan đến việc hết thời gian thuê, chẳng hạn như gửi thông báo cho khách hàng về việc trả boardgame, tính phí phạt nếu có, v.v.
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/4585a7f7-a5c9-442c-bdab-a979662683f5)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/8c57313f-33de-419f-932c-a2752e43ab17)
 
 # 3. Tất cả Board game:
 **Giả sử mỗi boardgame chỉ thuộc duy nhất một thể loại**
 * Với trang board game chung
- *Hiển thị danh sách số lượng các thể loại đã cho thuê/ còn lại
+ *Hiển thị danh sách số lượng các thể loại đã cho thuê/ còn lại, tổng giá mua, doanh thu và hao hụt theo thể loại
 
-  | STT | Thể loại | Đã cho thuê| Còn lại|
-  |-----|----------|------------|--------|
-  | 1 | Xúc sắc | 12 | 9 | 
-  | 2| Ẩn vai trò | 2 | 10 | 
-  | 3| Thẻ bài | 10 | 6 | 
+  | STT | Thể loại | Đã cho thuê| Còn lại| Giá mua | Doanh thu | Hao hụt |
+  |-----|----------|------------|--------|---------|-----------|---------|
+  | 1 | Xúc sắc | 12 | 9 | 350.000 VND | 120.000 VND | 50.000 VND |
+  | 2| Ẩn vai trò | 2 | 10 | 350.000 VND | 120.000 VND | 50.000 VND |
+  | 3| Thẻ bài | 10 | 6 | 350.000 VND | 120.000 VND | 50.000 VND |
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/f98bcd12-57b0-4cdf-9cdc-f4912045234e)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/3bfa73e4-5941-4902-b395-6ff9da00deda)
 
  * Có tùy chọn thêm boardgame mới 
    * Sau khi click vào tùy chọn thêm boardgame mới -> Trang cho phép nhập thông tin boardgame mới cần thuê
@@ -82,48 +82,48 @@ Là danh sách các board game đang được cho thuê
       Luật chơi:
       Hình ảnh:
       ```
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/409de712-4862-4c67-a5c3-3696c08133e3)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/22a473f5-ffd8-4366-8f35-c3caab4d72d6)
 
 * Sau khi click vào từng thể loại 
   * Thông tin thể loại boardgame 
-  * danh sách số lượng các boardgame theo thể loại đã cho thuê/ còn lại
+  * danh sách số lượng các boardgame theo thể loại đã cho thuê/ còn lại, tổng giá mua, doanh thu và hao hụt theo boardgame 
 
-  | STT | Thể loại | Board game| Đã cho thuê| Còn lại |
-  |-----|----------|-----------|------------|---------|
-  | 1 | Thẻ bài | Uno | 7 | 2 |
-  | 2| Thẻ bài | Mèo nổ | 2 | 1 |
-  | 3| Thẻ bài | Bài tây | 1 | 3 | 
+  | STT | Thể loại | Board game| Đã cho thuê| Còn lại | Giá mua | Doanh thu | Hao hụt |
+  |-----|----------|-----------|------------|---------|---------|-----------|---------|
+  | 1 | Thẻ bài | Uno | 7 | 2 | 350.000 VND | 120.000 VND | 50.000 VND |
+  | 2| Thẻ bài | Mèo nổ | 2 | 1 | 350.000 VND | 120.000 VND | 50.000 VND |
+  | 3| Thẻ bài | Bài tây | 1 | 3 | 350.000 VND | 120.000 VND | 50.000 VND |
   
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/b5c1748b-c206-40b4-8d55-af20cecd70d6)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/36354cfa-432e-468d-85a7-5a6672af3625)
 
 * Sau khi click vào từng Board game 
   * Thông tin boardgame: Hiển thị các thông tin về boardgame như tên, liệt kê các phiên bản
-  * Danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
+  * Danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại, tổng giá mua, doanh thu và hao hụt theo phiên bản
 
-  | STT | Thể loại | Board game| Phiên bản | Đã cho thuê| Còn lại |
-  |-----|----------|-----------|-----------|------------|---------|
-  | 1 | Thẻ bài | Uno | Mattel | 3 | 0 |
-  | 2| Thẻ bài | Uno | Battle | 2 | 1 |
-  | 3| Thẻ bài | Uno | Storm | 2 | 1 | 
+  | STT | Thể loại | Board game| Phiên bản | Đã cho thuê| Còn lại | Giá mua | Doanh thu | Hao hụt |
+  |-----|----------|-----------|-----------|------------|---------|---------|-----------|---------|
+  | 1 | Thẻ bài | Uno | Mattel | 3 | 0 | 350.000 VND | 120.000 VND | 50.000 VND |
+  | 2| Thẻ bài | Uno | Battle | 2 | 1 | 350.000 VND | 120.000 VND | 50.000 VND |
+  | 3| Thẻ bài | Uno | Storm | 2 | 1 | 350.000 VND | 120.000 VND | 50.000 VND |
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/f69605a3-aa6a-453c-a90b-409adcc5bbd7)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/265bf88a-001d-48e4-b9a3-615d5c0a0e3c)
 
 * Sau khi click vào từng Phiên bản -> ta có danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại
   * Thông tin boardgame: Hiển thị các thông tin về boardgame như MSBG, tên, nội dung cụ thể đối với phiên bản, mô tả
-  * danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại và tình trạng của các boardgame (Đang cho thuê / kho), ghi chú đối với từng boardgame (hư hỏng?)
+  * danh sách số lượng các boardgame / phiên bản theo thể loại đã cho thuê/ còn lại và tình trạng của các boardgame (Đang cho thuê / kho), ghi chú đối với từng boardgame (hư hỏng?), tổng giá mua, doanh thu và hao hụt theo từng boardgame 
 
-  | STT | Thể loại | Board game| Phiên bản | MSBG | Tình trạng | Ghi chú |
-  |-----|----------|-----------|-----------|------|------------|---------|
-  | 1 | Thẻ bài | Uno | Mattel | 12546723 | Đang cho thuê | Không |
-  | 2 | Thẻ bài | Uno | Mattel | 12546734 | Đang trong kho | Không |
-  | 3 | Thẻ bài | Uno | Mattel | 12546712 | Đang trong kho | Thiếu bài | 
+  | STT | Thể loại | Board game| Phiên bản | MSBG | Giá mua | Doanh thu | Hao hụt | Tình trạng | Ghi chú |
+  |-----|----------|-----------|-----------|------|---------|-----------|---------|------------|---------|
+  | 1 | Thẻ bài | Uno | Mattel | 12546723 | 350.000 VND | 120.000 VND | 50.000 VND | Đang cho thuê | Không |
+  | 2 | Thẻ bài | Uno | Mattel | 12546734 | 350.000 VND | 120.000 VND | 50.000 VND | Đang trong kho | Không |
+  | 3 | Thẻ bài | Uno | Mattel | 12546712 | 350.000 VND | 120.000 VND | 50.000 VND | Đang trong kho | Thiếu bài | 
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/7c316ae4-be0b-40a0-af6b-ad3ca229f430)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/ffd24db1-6100-40b0-b57b-7fb4599717ef)
   
   * Xóa boardgame: Cho phép admin có thể xóa 1 hoặc nhiều bộ boardgame 
     * Khi click vào xóa boardgame -> Trang cho chọn những boardgame cần được xóa, có thể tìm kiếm và lọc để tìm kiếm dễ dàng hơn
     
-    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/eae522d4-f808-4a0e-8994-7350105a4dab)
+    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/fa29657c-d879-4c0e-9c74-aeafd91b6723)
 
 *  Sau khi click vào từng boardgame 
    * Mô tả boardgame: Cung cấp mô tả ngắn về boardgame để admin và khách hàng có thể hiểu về nó.
@@ -143,4 +143,4 @@ Là danh sách các board game đang được cho thuê
    ```
    * Xóa boardgame đang xem: Cho phép admin xóa boardgame đang được xem trên trang hiện tại
 
-  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/b2eb29f6-5d3b-4eec-bade-2879ceb82db9)
+  ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/ba575755-2246-4a44-aa2f-3fd329a217b5)
