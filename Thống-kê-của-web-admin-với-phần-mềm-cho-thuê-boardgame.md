@@ -7,15 +7,15 @@
 
 
 # 2. Thống kê boardgame:
- * Thống kê sử dụng boardgame:
-   * Hiển thị thống kê về việc sử dụng boardgame theo từng loại hoặc danh sách boardgame.
+ * Thống kê boardgame được thuê:
+   * Hiển thị thống kê về việc sử dụng boardgame theo từng thể loại boardgame.
    * Số lần thuê và tỷ lệ sử dụng của từng boardgame.
- * Báo cáo tồn kho:
+ * Thống kê boardgame tồn kho:
    * Hiển thị thông tin về tình trạng tồn kho của boardgame.
    * Thống kê số lượng boardgame còn lại, boardgame được cho thuê nhiều nhất hoặc ít nhất, v.v.
- * Thống kê hoạt động đặt chỗ:
+ * Thống kê boardgame đặt chỗ:
    * Hiển thị thông tin về hoạt động đặt chỗ bao gồm số lượng đặt chỗ, trạng thái, ngày giờ, và boardgame được đặt chỗ.
-   * Thống kê số lượng đặt chỗ theo thời gian, boardgame, hoặc khách hàng.
+   * Thống kê số lượng đặt chỗ theo thể loại boardgame.
  * Biểu đồ hoặc biểu đồ cột để trực quan hóa thông tin.
 
    ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/c3e2baf5-63de-434c-bcf6-96cf959a2a93)
