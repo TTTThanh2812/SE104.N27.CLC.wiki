@@ -74,4 +74,4 @@
     ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e07febfd-0358-4aaa-9fbe-ec007c213aaa)
 
 ## Tổng quát với 1 khách hàng
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e5d62ae7-ffe0-4085-94fd-c90278bc5b42)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/3b2da0f1-bba4-4860-a1fb-7bb164697b6b)
