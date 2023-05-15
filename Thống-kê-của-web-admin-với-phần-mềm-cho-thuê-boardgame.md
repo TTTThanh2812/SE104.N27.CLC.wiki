@@ -3,7 +3,7 @@
  * Biểu đồ hoặc biểu đồ cột để trực quan hóa doanh thu theo thể loại.
  * Thông tin chi tiết về các boardgame có doanh thu cao nhất, thấp nhất và doanh thu trung bình của từng thể loại.
  
- ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/53366c1b-623a-4188-b0a1-16770e69e267)
+ ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/a4f48385-d5e9-42c1-b5ae-4f3514b8243b)
 
 
 # 2. Thống kê boardgame:
