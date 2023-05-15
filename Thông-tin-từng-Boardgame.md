@@ -13,7 +13,7 @@ Khi người dùng chọn vào boardgame, màn hình thông tin boardgame đư�
      + Đăng nhập Hiển thị thông báo
 
 ## Tìm kiếm boardgame
-   Khách hàng tiềm kiếm theo tên của boardgame khi chọn sẽ hiển thị thông tin của boardgame
+   Khách hàng tiềm kiếm theo tên của boardgame khi chọn sẽ hiển thị thông tin của boardgame có tiêu đề hoặc mô tả có từ khóa cần tìm
 
 ## Hiển thị thông tin boardgame
  - Tên boardgame
