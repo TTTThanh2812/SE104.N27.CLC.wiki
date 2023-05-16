@@ -1,7 +1,9 @@
 a./ Content: 
 
 Thông tin người dùng
+
    +) Giao diện:
+
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/c9af9863-287d-42b0-aaaa-c8a0301b2f5d)  
 
    +) Mô tả:
@@ -18,8 +20,10 @@ Thông tin người dùng
 | 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
 
 Boardgame đang đặt chỗ
+
  +) Giao diện:
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/3a48ea36-2ad1-4a12-999a-e696640bf36b)
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/380077e1-cc7d-4e94-bf23-8150ebe4ba1f)
 
  +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
@@ -35,8 +39,10 @@ Boardgame đang đặt chỗ
 | 8 | Giờ đặt chỗ | Label |  | Hiển thị giờ đặt chỗ |
 
 Boardgame đang thuê
+
  +) Giao diện:
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/3a48ea36-2ad1-4a12-999a-e696640bf36b)
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/71fc2408-c25d-4f51-adcc-c9b047a9d93a)
 
  +) Mô tả:
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
@@ -48,11 +54,15 @@ Boardgame đang thuê
 | 5 | Số ngày thuê | Label |  | Hiển thị số ngày thuê (tối đã 60 ngày) |
 | 6 | Tiền thuê | Label |  | Hiển thị tiền thuê Boardgame |
 | 6 | Tiền cọc | Label |  | Hiển thị tiền cọc Boadgame |
-| 7 | Ngày đặt chỗ | Label |  | Hiển thị ngày đặt chỗ |
-| 8 | Giờ đặt chỗ | Label |  | Hiển thị giờ đặt chỗ |
+| 7 | Ngày bắt đầu | Label |  | Hiển thị ngày bắt đầu thuê Boardgame |
+| 8 | Ngày kết thúc | Label |  | Hiển thị ngày kết thúc thuê Boardgame |
+| 5 | Số ngày thuê còn lại| Label |  | Hiển thị số ngày thuê còn lại (> 0)|
+| 6 | Tiền phạt | Label |  | Hiển thị tiền tiền phạt (khi quá hạn thuê Boardgame) |
 
 Danh sách đơn hàng
+
    +) Giao diện:
+
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/85b47867-1086-48ac-9ffe-7f0cd06693e8)
    
    +) Mô tả:
@@ -63,6 +73,23 @@ Danh sách đơn hàng
 b./ Footer
 
    +) Giao diện:
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/7846972b-fd72-4796-ad27-f0aad95b3a37)
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/a88c2ba0-8bef-4dbe-b9a8-2dd96d2d6e5d)
+
    +) Mô tả:
-       * Đề của boardgame hot, boardgame được khách hàng tìm kiếm nhiều
+ Đề cử boardgame hot, boardgame được khách hàng tìm kiếm nhiều:   
+   * Hiển thị 3 Boardgame hot, được khách hàng tìm kiếm nhiều nhất.
+   * Mỗi Boardgame hiển thị:
+       | STT | Tên | Kiểu | Ràng buộc | Chức năng |
+       |--------------|-------|------|-------|------|
+       | 1 | Tên Boardgame | Label |  | Hiển thị tên của Boardgame |
+       | 2 | Số lượng người chơi | Label |  | Hiển thị số lượng người chơi tối thiểu và tối đa |
+       | 3 | Thời gian | Label |  | Hiển thị thời gian chơi Boardgame (mang tính chất tham khảo) |
+       | 4 | Số ngày thuê | Label |  | Hiển thị số ngày thuê (tối đã 60 ngày) |
+| 6 | Tiền thuê | Label |  | Hiển thị tiền thuê Boardgame |
+| 6 | Tiền cọc | Label |  | Hiển thị tiền cọc Boadgame |
+| 7 | Ngày bắt đầu | Label |  | Hiển thị ngày bắt đầu thuê Boardgame |
+| 8 | Ngày kết thúc | Label |  | Hiển thị ngày kết thúc thuê Boardgame |
+| 5 | Số ngày thuê còn lại| Label |  | Hiển thị số ngày thuê còn lại (> 0)|
+| 6 | Tiền phạt | Label |  | Hiển thị tiền tiền phạt (khi quá hạn thuê Boardgame) |
+
