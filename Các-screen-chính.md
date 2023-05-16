@@ -2,14 +2,13 @@
  - Đăng ký
 
 *WEB KHÁCH HÀNG
- - Trang chủ
- - Thể loại
- - Thông tin từng board game
- - Nhập các thông tin để thuê
- - Xác nhận quy tắc
- - Thông tin người dùng
- - Bảng xếp hạng
- - Đổi mật khẩu
+
+ Sơ đồ màn hình
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/529e3eec-93fd-4ed6-807a-d68a12699588)
+
+Danh sách màn hình
+
 
 *WEB ADMIN
  - Khách hàng
