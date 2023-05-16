@@ -13,7 +13,7 @@ Danh sách màn hình
 |--------------|-------|------|-------|------|
 | 1 | Màn hình đăng kí | Màn hình nhập liệu | Đăng ký tài khoản mới |
 | 2 | Màn hình đăng nhập | Màn hình nhập liệu | Đăng nhập vào tài khoản |
-| 3 | Màn hình trang chủ |  |  |
+| 3 | Màn hình trang chủ |  | . |
 | 4 | Màn hình thể loại |  | Hiển thị các thể loại Boardgame |
 | 5 | Màn hình thông tin từng thể loại |  | Hiển thị các Boardgame của từng thể loại . |
 | 6 | Màn hình thông tin từng Boardgame |  | Hiển thị thông tin của từng Boardgame |
