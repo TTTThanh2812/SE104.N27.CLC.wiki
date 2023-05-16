@@ -83,13 +83,13 @@ b./ Footer
        | STT | Tên | Kiểu | Ràng buộc | Chức năng |
        |--------------|-------|------|-------|------|
        | 1 | Tên Boardgame | Label |  | Hiển thị tên của Boardgame |
-       | 2 | Số lượng người chơi | Label |  | Hiển thị số lượng người chơi tối thiểu và tối đa |
-       | 3 | Thời gian | Label |  | Hiển thị thời gian chơi Boardgame (mang tính chất tham khảo) |
-       | 4 | Số ngày thuê | Label |  | Hiển thị số ngày thuê (tối đã 60 ngày) |
-| 6 | Tiền thuê | Label |  | Hiển thị tiền thuê Boardgame |
-| 6 | Tiền cọc | Label |  | Hiển thị tiền cọc Boadgame |
-| 7 | Ngày bắt đầu | Label |  | Hiển thị ngày bắt đầu thuê Boardgame |
-| 8 | Ngày kết thúc | Label |  | Hiển thị ngày kết thúc thuê Boardgame |
-| 5 | Số ngày thuê còn lại| Label |  | Hiển thị số ngày thuê còn lại (> 0)|
-| 6 | Tiền phạt | Label |  | Hiển thị tiền tiền phạt (khi quá hạn thuê Boardgame) |
+       | 2 | Ảnh | Label |  | Hiển thị ảnh của Boardgame |
+       | 3 | Số lượng người chơi | Label |  | Hiển thị số lượng người chơi tối thiểu và tối đa |
+       | 4 | Thời gian | Label |  | Hiển thị thời gian chơi Boardgame (mang tính chất tham khảo) |
+       | 5 | Đánh giá | Label |  | Hiển thị số sao đánh giá |
+       | 6 | Số lượng đánh giá | Label |  | Hiển thị số lượng đánh giá của Boardgame đó |
+       | 7 | Mũi tên | Button |  | Chuyển sang trang thông tin của Boardgame đó |
+   * Kiểu của Boardgame: Div - có các thuộc tính giống một button.
+   * Có thể xem thêm thông tin của Boardgame bằng cách nhấn vào Boardgame đó.
+
 
