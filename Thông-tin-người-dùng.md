@@ -28,7 +28,7 @@
 | 5 | Email | Label |  | Hiển thị địa chỉ Email của khách hàng |
 | 6 | Điểm tích lũy | Label |  | Hiển thị điểm tích lũy của khách hàng |
 | 6 | Địa chỉ | Label |  | Hiển thị địa chỉ của khách hàng |
-| 7 | Đổi mật khẩu | Button |  | Chuyển đến màn hình Đổi mật khẩu để thay đổi mật khẩu |
+| 7 | Đổi mật khẩu | Button |  | Chuyển đến màn hình để thay đổi mật khẩu |
 | 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
 
 ## Boardgame đang đặt chỗ
