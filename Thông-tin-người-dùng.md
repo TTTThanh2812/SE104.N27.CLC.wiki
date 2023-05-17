@@ -1,6 +1,6 @@
-a./ Content: 
+# a./ Content: 
 
-Thông tin người dùng
+## Thông tin người dùng
 
    +) Giao diện:
 
@@ -19,7 +19,7 @@ Thông tin người dùng
 | 7 | Đổi mật khẩu | Button |  | Chuyển đến màn hình Đổi mật khẩu để thay đổi mật khẩu |
 | 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
 
-Boardgame đang đặt chỗ
+## Boardgame đang đặt chỗ
 
  +) Giao diện:
 
@@ -38,7 +38,7 @@ Boardgame đang đặt chỗ
 | 7 | Ngày đặt chỗ | Label |  | Hiển thị ngày đặt chỗ |
 | 8 | Giờ đặt chỗ | Label |  | Hiển thị giờ đặt chỗ |
 
-Boardgame đang thuê
+## Boardgame đang thuê
 
  +) Giao diện:
 
@@ -59,7 +59,7 @@ Boardgame đang thuê
 | 5 | Số ngày thuê còn lại| Label |  | Hiển thị số ngày thuê còn lại (> 0)|
 | 6 | Tiền phạt | Label |  | Hiển thị tiền tiền phạt (khi quá hạn thuê Boardgame) |
 
-Danh sách đơn hàng
+## Danh sách đơn hàng
 
    +) Giao diện:
 
@@ -70,7 +70,7 @@ Danh sách đơn hàng
 |--------------|-------|------|-------|------|
 | 1 | Danh sách đơn hàng | Listview |  | Hiển thị tên, số ngày, ngày thuê, ngày trả (lớn hơn ngày thuê), giá của các Boardgame đã thuê |
 
-b./ Footer
+# b./ Footer
 
    +) Giao diện:
 
