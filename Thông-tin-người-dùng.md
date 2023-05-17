@@ -89,7 +89,7 @@ b./ Footer
        | 5 | Đánh giá | Label |  | Hiển thị số sao đánh giá |
        | 6 | Số lượng đánh giá | Label |  | Hiển thị số lượng đánh giá của Boardgame đó |
        | 7 | Mũi tên | Button |  | Chuyển sang trang thông tin của Boardgame đó |
-   * Kiểu của Boardgame: Div - có các thuộc tính giống một button.
+   * Kiểu của Boardgame: Button.
    * Có thể xem thêm thông tin của Boardgame bằng cách nhấn vào Boardgame đó.
 
 
