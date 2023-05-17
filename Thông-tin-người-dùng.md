@@ -1,4 +1,4 @@
-* Khi người dùng chọn tab Tài khoản thì màn hình Thông tin người sẽ hiện ra.
+* Khi người dùng chọn tab Tài khoản thì màn hình Thông tin người dùng sẽ hiện ra.
 * Màn hình sẽ hiển thị:
     * Header.
     * Thanh tìm kiếm.
@@ -96,9 +96,9 @@
        |--------------|-------|------|-------|------|
        | 1 | Tên Boardgame | Label |  | Hiển thị tên của Boardgame |
        | 2 | Ảnh | Label |  | Hiển thị ảnh của Boardgame |
-       | 3 | Số lượng người chơi | Label |  | Hiển thị số lượng người chơi tối thiểu và tối đa |
-       | 4 | Thời gian | Label |  | Hiển thị thời gian chơi Boardgame (mang tính chất tham khảo) |
-       | 5 | Đánh giá | Label |  | Hiển thị số sao đánh giá |
+       | 3 | Số lượng người chơi | Label |  | Hiển thị số lượng người |
+       | 4 | Thời gian | Label |  | Hiển thị thời gian chơi Boardgame |
+       | 5 | Đánh giá | Label |  | Hiển thị số sao đánh giá (tối đa 5 sao) |
        | 6 | Số lượng đánh giá | Label |  | Hiển thị số lượng đánh giá của Boardgame đó |
        | 7 | Mũi tên | Button |  | Chuyển sang trang thông tin của Boardgame đó |
    * Kiểu của Boardgame: Button.
