@@ -1,4 +1,15 @@
-* Khi người dùng chọn tab Tài khoản thì màn hình sẽ hiện ra trang Thông tin
+* Khi người dùng chọn tab Tài khoản thì màn hình Thông tin người sẽ hiện ra.
+* Màn hình sẽ hiển thị:
+    * Header.
+    * Thanh tìm kiếm.
+    * Thông tin người dùng.
+    * Boardgame đang được đặt chỗ.
+    * Boardgame đang thuê.
+    * Danh sách các đơn hàng.
+    * Đề cử Boardgame hot.
+
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/ebfe3eb7-0313-4c31-b738-17ef533d778b)
+
 # a./ Content: 
 
 ## Thông tin người dùng
@@ -7,7 +18,7 @@
 
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/c9af9863-287d-42b0-aaaa-c8a0301b2f5d)  
 
-   +) Mô tả:
+   +) Mô tả: Hiển thị thông tin do người dùng nhập vào.
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
 |--------------|-------|------|-------|------|
 | 1 | Tên đăng nhập | Label |  | Hiển thị tên đăng nhập của khách hàng |
