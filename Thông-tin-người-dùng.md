@@ -1,4 +1,4 @@
-* Khi người dùng 
+* Khi người dùng chọn tab Tài khoản thì màn hình sẽ hiện ra trang Thông tin
 # a./ Content: 
 
 ## Thông tin người dùng
