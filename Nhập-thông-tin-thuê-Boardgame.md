@@ -37,15 +37,19 @@ Ngày thuê không thể là ngày ở quá khứ. Ngày thuê có thể chọn 
 ## Button "Huỷ"  
 ![Group 128](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/f2cc5d43-3202-4fa7-92a7-a3e0e2133215)
 
- - Cho phép khách hàng huỷ quy trình thuê, trở lại trang thông tin từng boardgame
+ - Cho phép khách hàng huỷ quy trình thuê, trở lại trang [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
 
 ## Button "Xong" 
 ![Group 127](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/74756ef0-b1f4-4739-8975-a7050529113e)
 
- - Nếu thông tin đầy đủ và không vi phạm quy tắc "Bạn đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)", hiển thị thuê thành công.
+ - Nếu thông tin đầy đủ và không vi phạm quy tắc "Bạn đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)", hiển thị thuê thành công. Sau đó, trở lại trang [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
+
 ![Group 173](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/4b01208a-0777-4480-b88f-a256e62b482a)
- - Nếu vi phạm quy tắc "Bạn đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)", hiển thị thuê không thành công.
+
+ - Nếu vi phạm quy tắc "Bạn đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)", hiển thị thuê không thành công. Sau đó, trở lại [Nhập thông tin thuê Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
+
 ![Group 174](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/99a96469-6645-4291-9d18-a3950f298911)
+
 
 ![Group 181](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/d88195dd-c4a3-47ef-9bb9-567a9f1d29ef)
 
