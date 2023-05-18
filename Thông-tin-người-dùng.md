@@ -8,7 +8,7 @@
     * Danh sách các đơn hàng.
     * Đề cử Boardgame hot.
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/ebfe3eb7-0313-4c31-b738-17ef533d778b)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/ee1f19bd-1fea-4827-ad2b-ba876bf3d529)
 
 # a./ Content: 
 
@@ -16,7 +16,7 @@
 
    +) Giao diện:
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/c9af9863-287d-42b0-aaaa-c8a0301b2f5d)  
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/11f50135-e375-4e9c-876c-8d4c7a7772bc)
 
    +) Mô tả: Hiển thị thông tin do người dùng nhập vào.
 | STT | Tên | Kiểu | Ràng buộc | Chức năng |
@@ -29,7 +29,9 @@
 | 6 | Điểm tích lũy | Label |  | Hiển thị điểm tích lũy của khách hàng |
 | 6 | Địa chỉ | Label |  | Hiển thị địa chỉ của khách hàng |
 | 7 | Đổi mật khẩu | Button |  | Chuyển đến màn hình [Đổi mật khẩu](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u) để thay đổi mật khẩu |
-| 8 | Log out | Button |  | Đăng xuất khỏi tài khoản hiện tại |
+| 8 | Đăng xuất | Button |  | Đăng xuất khỏi tài khoản hiện tại |
+| 8 | Chỉnh sửa thông tin | Button |  | Chuyển đến trang [Chỉnh sửa thông tin](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin) |
+
 
 ## Boardgame đang đặt chỗ
 
