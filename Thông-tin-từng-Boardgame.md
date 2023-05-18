@@ -41,6 +41,8 @@
  - Tên của khách hàng đánh giá
  - Đánh giá (tối đa 5.0), hiển thị theo sao.
  - Nội dung bình luận: nội dung bình luận của từng khách hàng
+** Số lượng các trang tuỳ vào số lượng bình luận hiện có, có thể chuyển đổi qua lại giữa các trang
+![z4357182641923_80c03fd5527eb50907eb301c936122a5](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/1e134600-c1bb-46b1-baa6-ab2e3c19759b)
 
 ## Đề cử các boardgame
 ![Đề cử](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/b105d282-43cd-43e5-9294-799cd795d93a)
