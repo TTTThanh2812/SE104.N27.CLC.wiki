@@ -21,7 +21,7 @@ Các button chuyển trang
 - Số điện thoại
 
 ## Button lưu thay đổi
-- Lưu thông tin và chuyển đến trang tài khoản
+- Lưu thông tin và chuyển đến trang [Tài khoản](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
 
 ## Footer
 
