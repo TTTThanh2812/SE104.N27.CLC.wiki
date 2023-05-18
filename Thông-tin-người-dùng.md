@@ -8,7 +8,7 @@
     * Danh sách các đơn hàng.
     * Đề cử Boardgame hot.
 
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/ee1f19bd-1fea-4827-ad2b-ba876bf3d529)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/5ee2615b-289d-4ba6-90a3-289c2aa8492c)
 
 # a./ Content: 
 
