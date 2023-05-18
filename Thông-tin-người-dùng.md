@@ -100,7 +100,7 @@
        | 4 | Thời gian | Label |  | Hiển thị thời gian chơi Boardgame |
        | 5 | Đánh giá | Label |  | Hiển thị số sao đánh giá (tối đa 5 sao) |
        | 6 | Số lượng đánh giá | Label |  | Hiển thị số lượng đánh giá của Boardgame đó |
-       | 7 | Mũi tên | Button |  | Chuyển sang trang thông tin của Boardgame đó |
+       | 7 | Mũi tên | Button |  | Chuyển sang trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) của Boardgame đó |
    * Kiểu của Boardgame: Button.
    * Có thể xem thêm thông tin của Boardgame bằng cách nhấn vào Boardgame đó.
 
