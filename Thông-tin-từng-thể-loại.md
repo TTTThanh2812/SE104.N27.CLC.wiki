@@ -28,6 +28,6 @@
 ![z4357251151761_7238e3d78813c9c20b4727e4d97c9eaf](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/c8e6487d-38e6-4d86-a047-e4b42970b50c)
 
  - Mỗi boardgame hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, đánh giá trung bình(tối đa 5 sao), số lượt đánh giá 
-**Có thể xem thêm thông tin bằng cách nhấn vào board game đó
+ **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame) đó
 
 ![Group 189](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/57cb8f63-696a-4af2-82e3-7f0a68970fc5)
