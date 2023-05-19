@@ -29,7 +29,7 @@
 ## Footer
 ![z4357270631838_b14fa7b48ddccf2a8e80a8db59da4323](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/591d3bc7-82c0-467b-a571-2a1b83e0ff39)
 
- - Hiển thị thông tin liên lạcnơi cho thuê boardgame: Địa chỉ, email, số điện thoại,...
+ - Hiển thị thông tin liên lạc nơi cho thuê boardgame: Địa chỉ, email, số điện thoại,...
 
 ![Category](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/a012e344-89bd-42f7-9eb3-79d8957d51f7)
 
