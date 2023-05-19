@@ -1,4 +1,4 @@
-
+ - Khi người dùng nhấn nút ![Group 172](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/930c5e3a-2268-4c66-a04c-f7a5de04f2af) thông tin thuê [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame/_edit)
 
 ## Nhập thông tin thuê
 ![z4357180305081_e276167a9273c5876df2406fe286f91a](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/a8167ff6-f7d5-4b9b-aea8-f25a3c645649)
