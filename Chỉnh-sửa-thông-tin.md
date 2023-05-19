@@ -1,15 +1,3 @@
-
-## Header
-
-![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/e321c659-e375-4648-af6a-14e9558d5e4c)
-
-Các button chuyển trang
-   - Trang chủ: chuyển đến Trang chủ của web
-   - Thể loại: chuyển đến trang thể loại
-   - Tài khoản: chuyển đến trang Tài khoản người dùng
-   - Bảng xếp hạng: chuyển đến trang Bảng xếp hạng
-   - Đăng nhập
-
 ## Nhập thông tin cần thay đổi
 
 ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/80826428-c02b-49c8-bc05-25fe9dc9a64e)
