@@ -9,6 +9,8 @@
 ![z4357270650650_ba646f6c0cd4b722d4e9516ab22c87bf](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/a0e4c311-b46b-49c5-a839-e0bd97d3bf28)
 
  - Mỗi trang hiển thị 4 thể loại, mỗi thể loại hiển thị 3 board game nổi bật
+![z4357270631839_69a5dccf1dc59a2092e44a29b0c55612](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/dfb0ef33-0c97-464a-b9a5-9e05eda6eea3)
+
  - Số lượng trang tuỳ thuộc vào số lượng thể loại, có thể chuyển đổi giữ các trang 
 ![z4357182641923_80c03fd5527eb50907eb301c936122a5](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/9460cb25-bf18-479f-afda-dd880528a1ff)
 
