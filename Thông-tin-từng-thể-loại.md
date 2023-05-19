@@ -2,7 +2,7 @@
 - Trang thông tin từng khách hàng hiển thị
    + [Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Header)
    + [Thanh tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm)
-   + [Tuỳ chọn](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
+   + [Tuỳ chọn](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/T%C3%B9y-ch%E1%BB%8Dn)
    + Các boardgame thuộc thể loại
    + Đề cử Boardgame
 
