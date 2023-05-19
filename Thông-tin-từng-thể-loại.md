@@ -1,4 +1,4 @@
-- Khi người dùng chọn vào thể loại, màn hình thông tin boardgame được hiển thị
+- Khi người dùng chọn vào thể loại, màn hình thông tin thể loại được hiển thị
 - Trang thông tin từng thể loại hiển thị
    + [Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Header)
    + [Thanh tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm)
