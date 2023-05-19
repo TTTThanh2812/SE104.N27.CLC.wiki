@@ -29,5 +29,6 @@
  - Mỗi boardgame hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, đánh giá trung bình(tối đa 5 sao), số lượt đánh giá 
  **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) đó
 
-![Detail Category (1)](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/1a491353-c86d-4820-83c1-af7cfa6f34dc)
+![Group 189 (1)](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/f4ef82f4-d865-443a-9cf5-08fe38dd4529)
+
 
