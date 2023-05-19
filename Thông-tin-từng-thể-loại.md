@@ -17,7 +17,7 @@
 ![z4357251151761_7238e3d78813c9c20b4727e4d97c9eaf](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/227aba23-2b38-4903-be5e-518892d30fb1)
 
   - Mỗi boardgame hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, đánh giá trung bình(tối đa 5 sao), số lượt đánh giá 
- **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame) đó
+ **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) đó
 
 ## Đề cử các boardgame
 ![Đề cử](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/b105d282-43cd-43e5-9294-799cd795d93a)
@@ -27,6 +27,6 @@
 ![z4357251151761_7238e3d78813c9c20b4727e4d97c9eaf](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/c8e6487d-38e6-4d86-a047-e4b42970b50c)
 
  - Mỗi boardgame hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, đánh giá trung bình(tối đa 5 sao), số lượt đánh giá 
- **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame) đó
+ **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) đó
 
 ![Group 189](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/57cb8f63-696a-4af2-82e3-7f0a68970fc5)
