@@ -46,6 +46,7 @@ Ngày thuê không thể là ngày ở quá khứ. Ngày thuê có thể chọn 
 ![Group 173](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/4b01208a-0777-4480-b88f-a256e62b482a)
 
  - Nếu vi phạm quy tắc "Bạn đang thuê 1 boardgame khác nên không thể đặt chỗ boardgame mới được (thời gian còn lại của boardgame cũ > 12 tiếng)", hiển thị thuê không thành công. Sau đó, trở lại [Nhập thông tin thuê Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
+ - Nếu chưa nhập đầy đủ thông tin cá nhân, hiển thị thuê không thành công. Sau đó, trở lại [Thông tin khách hàng](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
 
 ![Group 174](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/99a96469-6645-4291-9d18-a3950f298911)
 
