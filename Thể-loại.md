@@ -1,5 +1,5 @@
-- Khi người dùng chọn vào boardgame, màn hình thông tin boardgame được hiển thị
-- Trang thông tin từng khách hàng hiển thị
+- Khi người dùng chọn vào Thể loại trên header, màn hình Thể loại được hiển thị
+- Trang Thể loại hiển thị
     + [Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Header)
     + [Thanh tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm)
     + Hiển thị các thể loại
