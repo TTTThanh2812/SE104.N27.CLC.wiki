@@ -1,9 +1,9 @@
 - Khi người dùng chọn vào boardgame, màn hình thông tin boardgame được hiển thị
 - Trang thông tin từng khách hàng hiển thị
- + [Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Header)
- + [Thanh tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm)
- + Hiển thị các thể loại
- + Footer
+    + [Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Header)
+    + [Thanh tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm)
+    + Hiển thị các thể loại
+    + Footer
 
 ## Hiển thị các thể loại
 ![z4357270650650_ba646f6c0cd4b722d4e9516ab22c87bf](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/a0e4c311-b46b-49c5-a839-e0bd97d3bf28)
