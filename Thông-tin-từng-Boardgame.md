@@ -10,18 +10,19 @@
 
 ## Hiển thị thông tin boardgame 
 ** Thông tin của từng Boardgame do Admin nhập và hiển thị trên web khách hàng
-![thông tin boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/4d0a9b96-0c73-4409-8ff5-7c0e9d51623a)
+   <img src ="https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/bc7e44c8-1397-48d6-9840-64f04cd3820b" wight="500" height="500">
 
  - Tên Boardgame
  - Đánh giá: lượng đánh giá trung bình của người dùng (tối đa 5.0), hiển thị theo sao
+ - Phiên bản: Phiên bản cụ thể của trò chơi đó, với những điểm khác biệt nhất định so với các phiên bản khác.
  - Giá thuê: đơn vị giá/ngày, giá thuê khác nhau giữa các Boardgame
  - Số lượng hiện có: tổng số lượng của Boardgame (không phân biệt phiên bản) - (số lượng Boardgame đã được đặt chỗ + Boardgame đang thuê)
  - Thời gian chơi board game: Mỗi loại Boardgame có thời gian khác nhau
  - Độ tuổi (16+, 13+,....)
  - Số lượng người chơi (2 người, 4-5 người)
- - Tác giả 
- - Nhà xuất bản
- - Năm xuất bản
+ - Tác giả: Người sáng tác ra boardgame  
+ - Nhà xuất bản: Nơi sản xuất ra boardgame 
+ - Năm xuất bản: Năm boardgame được xuất bản
  - Trạng thái: các trạng thái được cập nhật từ web admin ()
  - Mô tả: Mô tả sơ lượt về boardgame ( Thuộc thể loại, bối cảnh,.... )
  - Luật chơi: luật chơi của từng loại boardgame (cách chơi,..)
@@ -54,5 +55,5 @@
  - Mỗi boardgame hiển thị ảnh, tên đánh giá, số lượng người chơi, thời gian, đánh giá trung bình(tối đa 5 sao), số lượt đánh giá 
  **Nhấn vào vào boardgame để chuyển đến trang [Thông tin Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) đó
 
-![Detail Category](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/c53712fb-218f-4aee-b2a8-3616ef00a176)
+![Detail Category](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/008d48e0-c345-4f42-aea5-be86dda2e367)
 
