@@ -1,13 +1,12 @@
  - Khi người dùng nhấn nút ![Group 172](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/930c5e3a-2268-4c66-a04c-f7a5de04f2af) thông tin thuê [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
 
 ## Nhập thông tin thuê
-![z4357180305081_e276167a9273c5876df2406fe286f91a](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/a8167ff6-f7d5-4b9b-aea8-f25a3c645649)
+![z4357180305081_e276167a9273c5876df2406fe286f91a](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/e5ef3053-ecc1-4f3f-87a2-16cc3ff55c9b)
 
- - Chọn phiên bản, phiên bản sẽ khác nhau ở mỗi boardgame. Đối với những boardgame có 1 phiên bản hiển thị 1 phiên bản, khách hàng bắt buộc phải chọn phiên bản đó. Với các boardgame có nhiều phiên bản, hiển thị tất cả.
  - Chọn ngày thuê trên lịch
 ![Calendar](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/bb59fa54-ba1f-4044-96b3-3d8e2a98e54a)
 Ngày thuê không thể là ngày ở quá khứ. Ngày thuê có thể chọn từ thời gian thực đến khi hết hạn đặt chỗ.
- - Chọn số ngày thuê ( ngày thuê không vượt quá 60 ngày)
+ - Chọn số ngày thuê ( ngày thuê không vượt quá 60 ngày) - chỉ được nhập số nguyên dương lớn hơn 0
 
 ## Hiển thị thông tin khách hàng cần trả
 ![z4357180305010_c06fc52f213fead0ae0e1eaf772cc191](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/dc3e9b46-a78c-4c43-8569-f82205772787)
@@ -51,5 +50,5 @@ Ngày thuê không thể là ngày ở quá khứ. Ngày thuê có thể chọn 
 ![Group 174](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/99a96469-6645-4291-9d18-a3950f298911)
 
 
-![Group 181](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/d88195dd-c4a3-47ef-9bb9-567a9f1d29ef)
+![Group 181](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/83121577/ce718f96-b965-4cf7-8e58-92dd7f963bb8)
 
