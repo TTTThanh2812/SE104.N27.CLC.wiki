@@ -39,4 +39,11 @@
      + Cách 2: Chọn boardgame tiêu biểu ở [Trang chủ](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Trang-ch%E1%BB%A7-kh%C3%A1ch-h%C3%A0ng)
      + Cách 3: Chọn boardgame ở [Thể loại](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%E1%BB%83-lo%E1%BA%A1i)
  - Sau khi chọn boardgame, [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) được hiện lên, khách hàng có thể xem các thông tin về boardgame và nhấn nút "Thuê" -> Khách hàng [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
- - Sau khi có thông báo xác nhận đặt chỗ thành công khách hàng có thể đến địa chỉ trên web để thanh toán và nhận boardgame.(Thời gian giữ chỗ là 24 giờ)
+ - Sau khi có thông báo xác nhận đặt chỗ thành công khách hàng có thể đến địa chỉ trên web để thanh toán và nhận boardgame.
+ - Lưu ý: 
+    + Mỗi lần thuê chỉ thuê duy nhất được 1 boardgame.
+    + Thời gian giữ chỗ tối đa là 12 tiếng tính từ khi đặt chỗ thành công.
+    + Tiền thuê game sẽ bằng tổng tiền thuê và tiền cọc của các bộ game được chọn.
+    + Số ngày có thể thuê tối đa là 60 ngày.
+    + Phải trả lại boardgame theo đúng thời hạn (nếu trễ nộp thêm ?k /ngày). 
+    + Phải trả lại nguyên vẹn như khi được giao (nếu hư, mất nộp thêm ?k/chi tiết). (Tiền phạt sẽ tuỳ vào từng board game)
