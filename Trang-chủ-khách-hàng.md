@@ -22,18 +22,18 @@
 
 
 ## Hiển thị bảng xếp hạng top 3
-![z4358168639996_a0c6fe547acfd400ae94cbd49a995d0b](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/be3be97f-2dfa-48e2-80ce-0886bd360617)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/7f5d8541-aae5-4e4c-8eb1-b3874c952493)
 
  - Hiển thị top 3 game hot 
 
-![z4358168651506_d2d2cbd1b565b144d81ae4b9e7514b0f](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/5a75f774-5bdd-4104-bba0-e27c3b975bf2)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/5850bd9f-6ed0-4fa5-b906-185a667213a7)
 
  - Hiển thị 1 bình luận gần nhất, tên, đánh giá board game
  - Nhấn vào từng board game có thể xem được thông tin chi tiết của board game đó (chuyển trang thông tin board game)
 
 ## Hiển thị tóm tắt quy tắc thuê board game
 
-![z4358168537050_fe2f039cebea96bd392cca628f92e421](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/6c577c51-b297-4912-bc21-9c4cb713f73e)
+![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/421f2df3-0dfe-44d7-ab50-91afa401f433)
 
  - Mỗi lần thuê chỉ thuê duy nhất được 1 boardgame.
  - Thời gian giữ chỗ tối đa là 12 tiếng tính từ khi đặt chỗ thành công.
@@ -41,7 +41,7 @@
  - Số ngày có thể thuê tối đa là 60 ngày.
 
 ## Footer 
- ![z4357270631838_b14fa7b48ddccf2a8e80a8db59da4323](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115882420/591d3bc7-82c0-467b-a571-2a1b83e0ff39)
+ ![image](https://github.com/TTTThanh2812/SE104.N27.CLC/assets/115644900/5b62fda3-f037-491f-a3da-cd355e246f1e)
 
  - Hiển thị thông tin liên lạc nơi cho thuê boardgame: Địa chỉ, email, số điện thoại,...
 
