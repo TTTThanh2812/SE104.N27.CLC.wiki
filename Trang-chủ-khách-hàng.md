@@ -45,5 +45,3 @@
 
  - Hiển thị thông tin liên lạc nơi cho thuê boardgame: Địa chỉ, email, số điện thoại,...
 
-![Indexpage](https://www.figma.com/file/LdEOahSW7nXvPwSgvIUmo1/CNPM?type=design&node-id=147-4&t=vP7daEOnBwZjXAvK-4)
-
