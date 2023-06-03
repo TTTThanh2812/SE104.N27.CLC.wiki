@@ -1,51 +1,22 @@
-
-
-[Đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp)
-
-[Đăng ký](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-k%C3%BD)
-
-[Bảng xếp hạng](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/B%E1%BA%A3ng-x%E1%BA%BFp-h%E1%BA%A1ng)
-
-[Trang chủ](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Trang-ch%E1%BB%A7-kh%C3%A1ch-h%C3%A0ng)
-
-[Đổi mật khẩu](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%E1%BB%95i-m%E1%BA%ADt-kh%E1%BA%A9u)
-
-[Tuỳ chọn](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/T%C3%B9y-ch%E1%BB%8Dn)
-
-[Thể loại](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%E1%BB%83-lo%E1%BA%A1i)
-
-[Thông tin từng thể loại](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-th%E1%BB%83-lo%E1%BA%A1i)
-
-[Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame)
-
-[Tài khoản](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
-
-[Thông báo](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-b%C3%A1o)
-
-[Thanh tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm)
-
-[Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
-
-[Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Header)
-
-[Chỉnh sửa thông tin](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin)
-
-
-1. Khách hàng thuê Boardgame
- - Nếu chưa có tài khoản, khách hàng tạo tài khoản ở [Đăng ký](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-k%C3%BD) sau đó [Đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp)
- - Nếu đã có tài khoản, khách hàng [Đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp)
- - Sau khi [Đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp), khách hàng có thể chọn boardgame cacs boardgame được hiển thị.
- - Sau khi chọn boardgame, [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame) được hiện lên, khách hàng có thể xem các thông tin về boardgame và nhấn nút "Thuê" -> Khách hàng [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
- - Sau khi có thông báo xác nhận đặt chỗ thành công khách hàng có thể đến địa chỉ trên web để thanh toán và nhận boardgame.
- - Lưu ý: 
-    + Mỗi lần thuê chỉ thuê duy nhất được 1 boardgame.
-    + Thời gian giữ chỗ tối đa là 12 tiếng tính từ khi đặt chỗ thành công.
-    + Tiền thuê game sẽ bằng tổng tiền thuê và tiền cọc của các bộ game được chọn.
-    + Số ngày có thể thuê tối đa là 60 ngày.
-    + Phải trả lại boardgame theo đúng thời hạn (nếu trễ nộp thêm ?k /ngày). 
-    + Phải trả lại nguyên vẹn như khi được giao (nếu hư, mất nộp thêm ?k/chi tiết). (Tiền phạt sẽ tuỳ vào từng board game)
-2. Khách hàng trả boardgame khi đã đến hạn
- - Khi có thông báo đến hạn trả boardgame, khách hàng mang boardgame đến địa chỉ trên web, hoàn trả boardgame và nhận lại tiền cọc.
- - Sau khi boardgame được hoàn trả admin sẽ cập nhật lại trạng thái của boardgame và cho thuê.
-3. Khách hàng thay đổi thông tin tài khoản 
- - Khách hàng có thể thay đổi thông tin tài khoản ở trang [Tài khoản](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-ng%C6%B0%E1%BB%9Di-d%C3%B9ng)
+Sau khi vào trang web, trang đầu tiên là [trang chủ](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Trang-ch%E1%BB%A7-kh%C3%A1ch-h%C3%A0ng). Ở trang chủ, người dùng có thể xem được [header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/2.-Header), 1 số thể loại hot với mỗi thể loại xem được 3 boardgame tiểu biểu, xem được top 3 boardgame hot nhất (đang được đánh giá cao nhất), một số quy tắc khi thực hiện thuê boardgame. 
+- Nếu người dùng chọn vào phần “thể loại” ở thanh [Header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/2.-Header) hoặc chọn vào “xem tất cả” ở thể loại hot → đi tới trang [Thể loại](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%E1%BB%83-lo%E1%BA%A1i) 
+  - Khi đi tới trang [thể loại ](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%E1%BB%83-lo%E1%BA%A1i), người dùng có thể coi tất cả các thể loại, với mỗi thể loại có thể coi 3 boardgame tiêu biểu. Chọn vào “xem tất cả” → đi tới trang [Thông tin từng thể loại](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-th%E1%BB%83-lo%E1%BA%A1i)    
+    - Khi đi tới trang [thông tin từng thể loại](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-th%E1%BB%83-lo%E1%BA%A1i), người dùng có thể xem tất cả các boardgame thuộc thể loại đó, có thể lựa chọn theo sở thích ở thanh [tùy chọn](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/T%C3%B9y-ch%E1%BB%8Dn) và [tìm kiếm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Thanh-t%C3%ACm-ki%E1%BA%BFm) boardgame yêu thích ở thanh tìm kiếm   
+    - Khi người dùng chọn vào từng boardgame cụ thể → đi tới trang [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame)
+- Nếu người dùng chọn vào từng boardgame cụ thể → đi tới trang [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame)
+  - Ở trang [thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame), người dùng có thể xem chi tiết thông tin từng boardgame, số lượt đánh giá của boardgame đó cũng như xem được những boardgame được gợi ý có cùng thể loại.  
+  - Ở trang [thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame), khi người dùng chọn vào “thuê”
+    - Nếu người dùng chưa đăng nhập vào tài khoản → đi tới trang [Đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp)  
+      - Nếu người dùng đã có tài khoản, người dùng có thể nhập thông tin cá nhân vào trang đăng nhập sau đó → đi tới trang Nhập thông tin thuê  
+      - Nếu người dùng chưa có tài khoản chọn vào đăng ký → đi tới trang [Đăng ký](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-k%C3%BD). Sau khi đăng ký, người dùng trả lại về trang Đăng nhập để nhập thông tin cá nhân vào trang [đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp) sau đó → đi tới trang Nhập thông tin thuê  
+    - Nếu người dùng đã đăng nhập vào tài khoản → đi tới trang [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)   
+      - Ở trang [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame) người dùng có thể lựa chọn một số nhu cầu như phiên bản của boardgame, ngày thuê, số ngày,…
+      - Ở trang [Nhập thông tin thuê](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame) người dùng có thể xem được số tiền cần trả để có thể thuê boardgame cũng như ngày trả lại boardgame. Có thể xem một số thông tin và điều khoản khi thuê boardgame. 
+      - Chọn vào “hủy” người dùng huỷ quy trình thuê, trở lại trang [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame)
+      - Chọn vào “xong” người dùng nhận được thông báo 
+        - Nếu thông tin đầy đủ và không vi phạm quy tắc hiển thị thuê thành công. Sau đó, trở lại trang [Thông tin từng Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-tin-t%E1%BB%ABng-Boardgame)
+        - Nếu vi phạm quy tắc hiển thị thuê không thành công. Sau đó, trở lại [Nhập thông tin thuê Boardgame](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Nh%E1%BA%ADp-th%C3%B4ng-tin-thu%C3%AA-Boardgame)
+- Nếu người dùng chọn Logo, Trang chủ ở [header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/2.-Header) → sẽ đi tới [trang chủ](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Trang-ch%E1%BB%A7-kh%C3%A1ch-h%C3%A0ng)
+- Nếu người dùng chọn Boardgame hot ở [header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/2.-Header) → sẽ đi tới [Boardgame hot](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/B%E1%BA%A3ng-x%E1%BA%BFp-h%E1%BA%A1ng)
+- Nếu người dùng chọn Thông báo (icon chuông) ở [header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/2.-Header) → sẽ đi tới [thông báo](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Th%C3%B4ng-b%C3%A1o)
+- Nếu người dùng chọn Đăng nhập ở [header](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/2.-Header) → sẽ đi tới [đăng nhập](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/%C4%90%C4%83ng-nh%E1%BA%ADp)
