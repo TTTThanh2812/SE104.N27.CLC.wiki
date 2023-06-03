@@ -1,1 +1,0 @@
-[Khảo sát yêu cầu phần mềm](https://github.com/TTTThanh2812/SE104.N27.CLC/wiki/Kh%E1%BA%A3o-s%C3%A1t-y%C3%AAu-c%E1%BA%A7u-ph%E1%BA%A7n-m%E1%BB%81m)
